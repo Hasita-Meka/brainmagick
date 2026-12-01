@@ -9,6 +9,9 @@ come from solver._process_batch, and models trained without the CLIP loss are sc
 ClipLoss built from the run's config, as run_eval_probs does. Each window's sound file and start
 come from its own dataset (_get_bounds_times and its sound events, R9), so the audio window's
 start is used, not the EEG's. Windows that start outside every pool clip are skipped.
+The target-gap check (guide 5.3) is reported for the participant the pool was built from, where
+it should pass, and separately for the others, whose own triggers can put a window one sample
+away; run_eval_probs scores everyone against the first participant's targets in the same way.
 Writes results/S_<name>_s<seed>_<condition>.npy, true_ids.npy, participants.npy and, for
 condition 'own', results/G_<name>.npy.
 """
@@ -75,7 +78,7 @@ def window_table(datasets, pool):
 def score_test_windows(solver, clip, loader, wins, Yp, chunk=256):
     builder = solver.datasets.test.datasets[0].features
     keys = solver.used_features.keys()
-    rows, scores, rel_err, pos = [], [], [], 0
+    rows, scores, pos = [], [], 0
     with torch.no_grad():
         for batch in loader:
             n = len(batch.meg)
@@ -93,21 +96,26 @@ def score_test_windows(solver, clip, loader, wins, Yp, chunk=256):
             k = torch.as_tensor(keep, device=Z.device)
             Z, Yb, info = Z[k], Yb[k].float(), info[keep].reset_index(drop=True)
             Yc = Yp[torch.as_tensor(info['clip'].to_numpy(), device=Yp.device)].float()
-            rel_err.append(((Yb - Yc).flatten(1).norm(dim=1) / Yb.flatten(1).norm(dim=1)).max().item())
+            info["gap"] = ((Yb - Yc).flatten(1).norm(dim=1) / Yb.flatten(1).norm(dim=1)).cpu().numpy()
             scores.append(torch.cat([clip.get_scores(Z, Yp[j:j + chunk].float())
                                      for j in range(0, len(Yp), chunk)], dim=1).half().cpu())
             rows.append(info)
     if not pos == len(wins):
         raise SystemExit(f"the loader gave {pos} windows but the table has {len(wins)}")
-    print(f"largest relative gap between batch and pool targets: {max(rel_err):.1e} (want < 1e-3)")
-    return pd.concat(rows, ignore_index=True), torch.cat(scores).numpy()
+    out = pd.concat(rows, ignore_index=True)
+    p0 = out['participant'].iloc[0]
+    mine = out.loc[out['participant'] == p0, 'gap']
+    rest = out.loc[~(out['participant'] == p0), 'gap']
+    print(f"target gap, the participant the pool was built from: max {mine.max():.1e} (want < 1e-3)")
+    print(f"target gap, other participants: median {rest.median():.1e}, share above 1e-3: {(rest > 1e-3).mean():.2f}")
+    return out, torch.cat(scores).numpy()
 
 
 def assemble(win, flat, n_pool):
     assert not win.duplicated(["participant", "clip"]).any(), "two windows map to one (participant, clip)"
-    true_ids, parts = np.sort(win['clip'].unique()), np.sort(win.participant.unique())
+    true_ids, parts = np.sort(win['clip'].unique()), np.sort(win['participant'].unique())
     S = np.full((len(parts), len(true_ids), n_pool), np.nan, np.float16)
-    S[np.searchsorted(parts, win.participant), np.searchsorted(true_ids, win['clip'])] = flat
+    S[np.searchsorted(parts, win['participant']), np.searchsorted(true_ids, win['clip'])] = flat
     return S, true_ids, parts
 
 
@@ -125,8 +133,9 @@ def main(sig, name, seed, cond="own"):
     solver, clip, loader, datasets = load(sig)
     wins = window_table(datasets, pool)
     owner = np.repeat(np.arange(len(datasets)), [len(d) for d in datasets])
-    per = pd.Series((wins['clip'] >= 0).to_numpy()).groupby(owner).sum()
-    print(f"test windows: {len(wins)}, matched to a pool clip: {int((wins['clip'] >= 0).sum())} "
+    matched = (wins['clip'] >= 0).to_numpy()
+    per = pd.Series(matched).groupby(owner).sum()
+    print(f"test windows: {len(wins)}, matched to a pool clip: {int(matched.sum())} "
           f"({per.min()} to {per.max()} per participant)")
     win, flat = score_test_windows(solver, clip, loader, wins, Yp)
     S, true_ids, parts = assemble(win, flat, len(pool))
