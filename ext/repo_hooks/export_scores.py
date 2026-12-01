@@ -87,12 +87,12 @@ def score_test_windows(solver, clip, loader, wins, Yp, chunk=256):
             if Z is None:
                 continue
             info = info[reject.cpu().numpy()].reset_index(drop=True)
-            keep = (info.clip >= 0).to_numpy()
+            keep = (info["clip"] >= 0).to_numpy()
             if not keep.any():
                 continue
             k = torch.as_tensor(keep, device=Z.device)
             Z, Yb, info = Z[k], Yb[k].float(), info[keep].reset_index(drop=True)
-            Yc = Yp[torch.as_tensor(info.clip.to_numpy(), device=Yp.device)].float()
+            Yc = Yp[torch.as_tensor(info["clip"].to_numpy(), device=Yp.device)].float()
             rel_err.append(((Yb - Yc).flatten(1).norm(dim=1) / Yb.flatten(1).norm(dim=1)).max().item())
             scores.append(torch.cat([clip.get_scores(Z, Yp[j:j + chunk].float())
                                      for j in range(0, len(Yp), chunk)], dim=1).half().cpu())
@@ -105,9 +105,9 @@ def score_test_windows(solver, clip, loader, wins, Yp, chunk=256):
 
 def assemble(win, flat, n_pool):
     assert not win.duplicated(["participant", "clip"]).any(), "two windows map to one (participant, clip)"
-    true_ids, parts = np.sort(win.clip.unique()), np.sort(win.participant.unique())
+    true_ids, parts = np.sort(win["clip"].unique()), np.sort(win.participant.unique())
     S = np.full((len(parts), len(true_ids), n_pool), np.nan, np.float16)
-    S[np.searchsorted(parts, win.participant), np.searchsorted(true_ids, win.clip)] = flat
+    S[np.searchsorted(parts, win.participant), np.searchsorted(true_ids, win["clip"])] = flat
     return S, true_ids, parts
 
 
@@ -125,8 +125,8 @@ def main(sig, name, seed, cond="own"):
     solver, clip, loader, datasets = load(sig)
     wins = window_table(datasets, pool)
     owner = np.repeat(np.arange(len(datasets)), [len(d) for d in datasets])
-    per = pd.Series((wins.clip >= 0).to_numpy()).groupby(owner).sum()
-    print(f"test windows: {len(wins)}, matched to a pool clip: {int((wins.clip >= 0).sum())} "
+    per = pd.Series((wins["clip"] >= 0).to_numpy()).groupby(owner).sum()
+    print(f"test windows: {len(wins)}, matched to a pool clip: {int((wins["clip"] >= 0).sum())} "
           f"({per.min()} to {per.max()} per participant)")
     win, flat = score_test_windows(solver, clip, loader, wins, Yp)
     S, true_ids, parts = assemble(win, flat, len(pool))
