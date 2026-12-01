@@ -69,7 +69,8 @@ def targets(solver, template, feats):
         features_mask=torch.ones(x.shape, dtype=template.features_mask.dtype),
         subject_index=template.subject_index.repeat(n),
         recording_index=template.recording_index.repeat(n),
-        _recordings=[], _event_lists=[])
+        _recordings=list(template._recordings[:1]) * n,
+        _event_lists=list(template._event_lists[:1]) * n)
     with torch.no_grad():
         _, out, _, reject = solver._process_batch(batch)
     if out is None or not bool(reject.all()):
