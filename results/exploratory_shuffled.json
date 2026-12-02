@@ -1,0 +1,32 @@
+{
+  "w2v_s1": {
+    "model easy": 0.543,
+    "model hard": 0.532,
+    "target easy": 0.727,
+    "target hard": 0.77,
+    "model vs train": 0.541,
+    "model vs valid": 0.558,
+    "model vs test": 0.499,
+    "model vs gap": 0.552
+  },
+  "deepmel_s1": {
+    "model easy": 0.516,
+    "model hard": 0.507,
+    "target easy": 0.569,
+    "target hard": 0.536,
+    "model vs train": 0.526,
+    "model vs valid": 0.506,
+    "model vs test": 0.5,
+    "model vs gap": 0.503
+  },
+  "envelope_s1": {
+    "model easy": 0.496,
+    "model hard": 0.5,
+    "target easy": 0.482,
+    "target hard": 0.5,
+    "model vs train": 0.496,
+    "model vs valid": 0.506,
+    "model vs test": 0.5,
+    "model vs gap": 0.489
+  }
+}
