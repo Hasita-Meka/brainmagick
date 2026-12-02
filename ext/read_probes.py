@@ -61,6 +61,14 @@ def per_window(name, true_ids, eligible, hard):
 
 
 
+def diff3(a, b):
+    """ST.bootstrap_diff as (point, low, high), whichever form it returns."""
+    r = ST.bootstrap_diff(a, b)
+    if len(r) == 3:
+        return float(r[0]), float(r[1]), float(r[2])
+    return float(r[0]), float(r[1][0]), float(r[1][1])
+
+
 def main():
 
     z = np.load(R + "lineups.npz")
@@ -107,9 +115,9 @@ def main():
 
     for name, (fe, fh, t) in rows.items():
 
-        d, (lo, hi) = ST.bootstrap_diff(fe0, fe)
+        d, lo, hi = diff3(fe0, fe)
 
-        dh, (lo_h, hi_h) = ST.bootstrap_diff(fh0, fh)
+        dh, lo_h, hi_h = diff3(fh0, fh)
 
         out[name] = {"F_easy": float(M.group(fe)), "F_hard": float(M.group(fh)), "top10_paper": t,
 
