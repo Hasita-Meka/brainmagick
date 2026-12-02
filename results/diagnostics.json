@@ -1,0 +1,171 @@
+{
+  "anchor_check": {
+    "loud": {
+      "R": 0.271,
+      "R_ci": [
+        0.048,
+        0.446
+      ],
+      "R_anchor": 0.592,
+      "R_anchor_ci": [
+        0.52,
+        0.656
+      ],
+      "R_minus_anchor": -0.321,
+      "R_minus_anchor_ci": [
+        -0.545,
+        -0.139
+      ],
+      "passes": false
+    },
+    "loud_raw": {
+      "R": 0.271,
+      "R_ci": [
+        0.048,
+        0.446
+      ],
+      "R_anchor": 0.626,
+      "R_anchor_ci": [
+        0.555,
+        0.693
+      ],
+      "R_minus_anchor": -0.355,
+      "R_minus_anchor_ci": [
+        -0.577,
+        -0.175
+      ],
+      "passes": false
+    },
+    "envelope": {
+      "R": 0.271,
+      "R_ci": [
+        0.048,
+        0.446
+      ],
+      "R_anchor": 0.655,
+      "R_anchor_ci": [
+        0.583,
+        0.718
+      ],
+      "R_minus_anchor": -0.384,
+      "R_minus_anchor_ci": [
+        -0.616,
+        -0.206
+      ],
+      "passes": false
+    }
+  },
+  "raw_anchor": {
+    "w2v_loud": {
+      "p": 0.339,
+      "p_ci": [
+        0.203,
+        0.458
+      ],
+      "R_loud": 0.654
+    },
+    "w2v_loud_raw": {
+      "p": 0.265,
+      "p_ci": [
+        0.123,
+        0.404
+      ],
+      "R_loud": 0.685
+    },
+    "deepmel_loud": {
+      "p": -0.251,
+      "p_ci": [
+        -0.621,
+        0.024
+      ],
+      "R_loud": 0.627
+    },
+    "deepmel_loud_raw": {
+      "p": -0.493,
+      "p_ci": [
+        -0.966,
+        -0.141
+      ],
+      "R_loud": 0.66
+    }
+  },
+  "w2v_minus_deepmel": {
+    "F_easy": {
+      "diff": 0.071,
+      "ci": [
+        0.055,
+        0.087
+      ]
+    },
+    "R": {
+      "diff": 0.17,
+      "ci": [
+        0.123,
+        0.219
+      ]
+    },
+    "p": {
+      "diff": 0.59,
+      "ci": [
+        0.362,
+        0.918
+      ]
+    }
+  },
+  "shuffled_by_distance": {
+    "w2v_s1": {
+      "same file, 3-10 s": {
+        "F": 0.537,
+        "pairs": 3432
+      },
+      "same file, >10 s": {
+        "F": 0.531,
+        "pairs": 3476
+      },
+      "other file": {
+        "F": 0.546,
+        "pairs": 23174
+      },
+      "all pairs": {
+        "F": 0.543,
+        "pairs": 30082
+      }
+    },
+    "deepmel_s1": {
+      "same file, 3-10 s": {
+        "F": 0.517,
+        "pairs": 3432
+      },
+      "same file, >10 s": {
+        "F": 0.505,
+        "pairs": 3476
+      },
+      "other file": {
+        "F": 0.517,
+        "pairs": 23174
+      },
+      "all pairs": {
+        "F": 0.516,
+        "pairs": 30082
+      }
+    },
+    "envelope_s1": {
+      "same file, 3-10 s": {
+        "F": 0.508,
+        "pairs": 3432
+      },
+      "same file, >10 s": {
+        "F": 0.488,
+        "pairs": 3476
+      },
+      "other file": {
+        "F": 0.495,
+        "pairs": 23174
+      },
+      "all pairs": {
+        "F": 0.496,
+        "pairs": 30082
+      }
+    }
+  }
+}

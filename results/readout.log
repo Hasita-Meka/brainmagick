@@ -1,0 +1,41 @@
+/courses/CS7150.202710/students/meka.ha/brainmagick/ext/readout.py:152: RuntimeWarning: Mean of empty slice
+  fe = np.nanmean([s[0] for s in per_seed], axis=0)
+/courses/CS7150.202710/students/meka.ha/brainmagick/ext/readout.py:154: RuntimeWarning: Mean of empty slice
+  fh = np.nanmean([s[1] for s in per_seed], axis=0)
+/courses/CS7150.202710/students/meka.ha/brainmagick/ext/readout.py:152: RuntimeWarning: Mean of empty slice
+  fe = np.nanmean([s[0] for s in per_seed], axis=0)
+/courses/CS7150.202710/students/meka.ha/brainmagick/ext/readout.py:154: RuntimeWarning: Mean of empty slice
+  fh = np.nanmean([s[1] for s in per_seed], axis=0)
+===== w2v
+seed 1: F_easy 0.777 [0.750, 0.803]  F_hard 0.718 [0.691, 0.744]  R 0.786 [0.747, 0.825]  R_loud 0.654 [0.632, 0.679]  R_even 0.964 [0.956, 0.972]  p 0.426 [0.298, 0.551]
+   top1/top10 paper 0.058/0.289  top10 easy50 0.587  hard50 0.483  shuffled 0.548  split {"train": 0.775, "held_out": 0.772}
+   zone: unresolved (interval crosses a boundary)
+seed 2: F_easy 0.745 [0.718, 0.770]  F_hard 0.664 [0.639, 0.690]  R 0.670 [0.607, 0.727]  R_loud 0.641 [0.616, 0.667]  R_even 0.962 [0.952, 0.972]  p 0.088 [-0.108, 0.262]
+   top1/top10 paper 0.051/0.264  top10 easy50 0.526  hard50 0.375  shuffled 0.516  split {"train": 0.741, "held_out": 0.75}
+   zone: loudness-driven
+seed 3: F_easy 0.804 [0.778, 0.831]  F_hard 0.745 [0.721, 0.771]  R 0.806 [0.769, 0.839]  R_loud 0.668 [0.645, 0.693]  R_even 0.966 [0.958, 0.973]  p 0.463 [0.338, 0.576]
+   top1/top10 paper 0.080/0.317  top10 easy50 0.627  hard50 0.517  shuffled 0.546  split {"train": 0.804, "held_out": 0.8}
+   zone: mixed
+pooled: F_easy 0.775 [0.750, 0.799]  F_hard 0.709 [0.687, 0.733]  R 0.759 [0.720, 0.795]  R_loud 0.654 [0.632, 0.678]  R_even 0.964 [0.955, 0.972]  p 0.339 [0.203, 0.458]
+   zone: unresolved (interval crosses a boundary)
+===== envelope
+seed 1: F_easy 0.584 [0.556, 0.610]  F_hard 0.530 [0.508, 0.551]  R 0.357 [0.128, 0.535]  R_loud 0.592 [0.519, 0.656]
+   top1/top10 paper 0.015/0.113  top10 easy50 0.302  hard50 0.193  shuffled 0.488  split {"train": 0.584, "held_out": 0.591}
+seed 2: F_easy 0.606 [0.574, 0.636]  F_hard 0.550 [0.526, 0.574]  R 0.466 [0.302, 0.617]  R_loud 0.597 [0.544, 0.648]
+   top1/top10 paper 0.021/0.126  top10 easy50 0.337  hard50 0.216  shuffled 0.491  split {"train": 0.607, "held_out": 0.615}
+seed 3: F_easy 0.560 [0.537, 0.583]  F_hard 0.488 [0.467, 0.509]  R -0.194 [-0.724, 0.140]  R_loud 0.580 [0.474, 0.668]
+   top1/top10 paper 0.008/0.090  top10 easy50 0.272  hard50 0.132  shuffled 0.496  split {"train": 0.562, "held_out": 0.559}
+pooled: F_easy 0.583 [0.560, 0.607]  F_hard 0.523 [0.503, 0.542]  R 0.271 [0.048, 0.446]  R_loud 0.592 [0.520, 0.656]
+   anchor check (guide 8.2): envelope R 0.271 OUTSIDE R_loud's interval [0.520, 0.656]
+===== deepmel
+seed 1: F_easy 0.732 [0.707, 0.758]  F_hard 0.670 [0.643, 0.697]  R 0.731 [0.672, 0.785]  R_loud 0.637 [0.612, 0.663]  R_even 0.914 [0.900, 0.928]  p 0.342 [0.128, 0.531]
+   top1/top10 paper 0.050/0.239  top10 easy50 0.499  hard50 0.393  shuffled 0.513  split {"train": 0.738, "held_out": 0.728}
+   zone: unresolved (interval crosses a boundary)
+seed 2: F_easy 0.677 [0.652, 0.702]  F_hard 0.591 [0.569, 0.613]  R 0.516 [0.428, 0.596]  R_loud 0.619 [0.588, 0.650]  R_even 0.801 [0.771, 0.830]  p -0.563 [-1.202, -0.102]
+   top1/top10 paper 0.026/0.165  top10 easy50 0.409  hard50 0.274  shuffled 0.514  split {"train": 0.677, "held_out": 0.676}
+   zone: loudness-driven
+seed 3: F_easy 0.705 [0.680, 0.729]  F_hard 0.607 [0.586, 0.628]  R 0.521 [0.449, 0.588]  R_loud 0.626 [0.600, 0.655]  R_even 0.825 [0.802, 0.848]  p -0.532 [-0.999, -0.176]
+   top1/top10 paper 0.042/0.207  top10 easy50 0.454  hard50 0.304  shuffled 0.501  split {"train": 0.709, "held_out": 0.7}
+   zone: loudness-driven
+pooled: F_easy 0.705 [0.685, 0.726]  F_hard 0.623 [0.605, 0.642]  R 0.589 [0.535, 0.641]  R_loud 0.627 [0.600, 0.656]  R_even 0.847 [0.832, 0.860]  p -0.251 [-0.621, 0.024]
+   zone: loudness-driven
