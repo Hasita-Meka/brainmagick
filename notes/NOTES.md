@@ -54,3 +54,9 @@ Repo `Envelope` against ext/envelope.py, per sound file: r = 0.982 to 0.992 as c
 | no subject layer | 2036 | 533259f7 | 256 | 16 (6) | 50 min | 21.90 | |
 | no subject layer | 2037 | f75ef560 | 256 | 14 (4) | 47 min | 18.12 | |
 | no subject layer | 2038 | 5d7b89a1 | 256 | 16 (6) | 50 min | 21.77 | |
+
+## Results-phase notes (Dec 2)
+
+- R10: Deep Mel's targets come from its trained speech module applied to the mel features in the solver's batch processing; its output is 768 channels wide (Y_deepmel: 2040 x 768 x 343).
+- Exports put every solver module in evaluation mode. Before that, Deep Mel's speech module ran in training mode, its BatchNorm used batch statistics, and the target gap for S01 was 0.07 to 0.11; after, 2.1e-4.
+- Pool clip starts come from the first test participant's word triggers on the 120 Hz grid, not the word table's onsets, which were one sample off for about 6% of clips. Other participants' triggers differ by a sample, the same convention run_eval_probs uses.
