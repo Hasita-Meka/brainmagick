@@ -36,6 +36,10 @@ def load(sig):
     solver = play.get_solver_from_sig(sig)
     solver.model.eval()
     solver.loss.eval()
+    if hasattr(solver, 'all_models'):
+        solver.all_models.eval()
+    if getattr(solver, 'feature_model', None) is not None:
+        solver.feature_model.eval()
     if solver.args.optim.loss == "clip":
         clip = solver.loss
     else:
