@@ -1,0 +1,177 @@
+{
+  "no_frontopolar": {
+    "center": [
+      0.5,
+      0.92
+    ],
+    "sensors_removed": 9
+  },
+  "no_fronto_central": {
+    "center": [
+      0.5,
+      0.62
+    ],
+    "sensors_removed": 7
+  },
+  "no_left_temporal": {
+    "center": [
+      0.08,
+      0.5
+    ],
+    "sensors_removed": 8
+  },
+  "no_right_temporal": {
+    "center": [
+      0.92,
+      0.5
+    ],
+    "sensors_removed": 8
+  },
+  "no_occipital": {
+    "center": [
+      0.5,
+      0.08
+    ],
+    "sensors_removed": 7
+  },
+  "random_patch0": {
+    "center": [
+      0.17541472613811493,
+      0.8609277009963989
+    ],
+    "sensors_removed": 6
+  },
+  "random_patch1": {
+    "center": [
+      0.5,
+      0.2447676956653595
+    ],
+    "sensors_removed": 7
+  },
+  "random_patch2": {
+    "center": [
+      0.7273510694503784,
+      0.372455358505249
+    ],
+    "sensors_removed": 8
+  },
+  "random_patch3": {
+    "center": [
+      0.11106902360916138,
+      0.18759988248348236
+    ],
+    "sensors_removed": 4
+  },
+  "random_patch4": {
+    "center": [
+      0.7819949984550476,
+      0.7878207564353943
+    ],
+    "sensors_removed": 8
+  },
+  "random_patch5": {
+    "center": [
+      0.3456590175628662,
+      0.8837571144104004
+    ],
+    "sensors_removed": 8
+  },
+  "random_patch6": {
+    "center": [
+      0.0,
+      0.6163735389709473
+    ],
+    "sensors_removed": 5
+  },
+  "random_patch7": {
+    "center": [
+      0.7145689129829407,
+      0.04920502007007599
+    ],
+    "sensors_removed": 5
+  },
+  "random_patch8": {
+    "center": [
+      0.5788944959640503,
+      0.14124052226543427
+    ],
+    "sensors_removed": 9
+  },
+  "random_patch9": {
+    "center": [
+      0.5,
+      1.0
+    ],
+    "sensors_removed": 7
+  },
+  "random_patch10": {
+    "center": [
+      0.6102601885795593,
+      0.781344473361969
+    ],
+    "sensors_removed": 9
+  },
+  "random_patch11": {
+    "center": [
+      0.6719567179679871,
+      0.08492963016033173
+    ],
+    "sensors_removed": 8
+  },
+  "random_patch12": {
+    "center": [
+      0.9256079196929932,
+      0.7030491232872009
+    ],
+    "sensors_removed": 8
+  },
+  "random_patch13": {
+    "center": [
+      0.5,
+      0.5251774191856384
+    ],
+    "sensors_removed": 7
+  },
+  "random_patch14": {
+    "center": [
+      0.2180050164461136,
+      0.7878207564353943
+    ],
+    "sensors_removed": 8
+  },
+  "random_patch15": {
+    "center": [
+      0.6223061680793762,
+      0.45213502645492554
+    ],
+    "sensors_removed": 7
+  },
+  "random_patch16": {
+    "center": [
+      0.6719567179679871,
+      0.9654252529144287
+    ],
+    "sensors_removed": 6
+  },
+  "random_patch17": {
+    "center": [
+      0.8889309763908386,
+      0.18759988248348236
+    ],
+    "sensors_removed": 5
+  },
+  "random_patch18": {
+    "center": [
+      0.2854310870170593,
+      0.04920502007007599
+    ],
+    "sensors_removed": 4
+  },
+  "random_patch19": {
+    "center": [
+      0.5,
+      0.671262264251709
+    ],
+    "sensors_removed": 7
+  }
+}
