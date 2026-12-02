@@ -1,3 +1,52 @@
+
+# CS 7150 project: reproducing and extending Défossez et al. (2023) on Brennan EEG
+
+
+
+Hasita Meka and Ardhra Ann Denny, Northeastern University, CS 7150 Deep Learning (Fall 2026).
+
+
+
+This repository is a fork of [facebookresearch/brainmagick](https://github.com/facebookresearch/brainmagick), the code for Défossez et al. (2023), "Decoding speech perception from non-invasive brain recordings", *Nature Machine Intelligence*. Our work is on this branch:
+
+
+
+- **Reproduction** of the Brennan and Hale (2019) EEG column of Tables 2 and 3. Tag `reproduction` marks the code used for those runs.
+
+- **Extension:** loudness-matched lineups, asking how much of the decoder's accuracy survives when the wrong candidates have a loudness contour similar to the right one. Predictions were committed before the results (tag `predictions-v1`).
+
+
+
+| Folder | Contents |
+
+| --- | --- |
+
+| `ext/` | Extension code: step zero, lineups, anchors, metrics, read-out, repo hooks |
+
+| `bm/` | The upstream package, plus our envelope target in `bm/features/audio.py` |
+
+| `notes/` | Code notes, committed predictions, word and window tables |
+
+| `results/` | Read-out files (reports, figures, logs); large score and feature arrays are not included |
+
+| `cluster/` | Slurm job scripts, job logs and per-run histories from Northeastern's Explorer cluster |
+
+| `tests/`, `demo/` | Synthetic checks for the extension code; the interactive demo (in progress) |
+
+
+
+Not included: the Brennan EEG data (Deep Blue, record bg257f92t), the preprocessing cache, model checkpoints, and arrays over 20 MB. The upstream license (CC BY-NC 4.0) applies.
+
+
+
+The upstream README follows.
+
+
+
+---
+
+
+
 [![CircleCI](https://dl.circleci.com/status-badge/img/gh/facebookresearch/brainmagick/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/facebookresearch/brainmagick/tree/main)
 
 # Decoding speech from non-invasive recordings of brain activity

@@ -1,0 +1,1 @@
+["model=clip_conv", "dset.selections=[\"gwilliams2022\"]", "seed=2037", "optim.loss=\"mse\"", "dset.features=[\"MelSpectrum\"]"]

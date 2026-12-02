@@ -1,0 +1,1 @@
+["model=clip_conv", "dset.selections=[\"audio_mous\"]", "seed=2038", "dset.force_uid_assignement=true", "optim.max_batches=1", "optim.epochs=1", "test.wer_random=true"]

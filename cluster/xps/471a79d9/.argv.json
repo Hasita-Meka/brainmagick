@@ -1,0 +1,1 @@
+["model=clip_conv", "dset.selections=[\"brennan2019\"]", "seed=2038", "optim.max_batches=1", "optim.epochs=1", "test.wer_random=true", "optim.batch_size=256"]

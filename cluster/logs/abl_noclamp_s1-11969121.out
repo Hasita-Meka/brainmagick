@@ -1,0 +1,567 @@
+Tesla V100-SXM2-32GB, 32768 MiB
+Started: Wed Nov 18 10:02:14 AM EST 2026  args: 4395629c optim.batch_size=256 norm.max_scale=1e12
+Hostname d1011 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:237: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+[1mParser[0m Injecting argv ['model=clip_conv', 'dset.selections=["brennan2019"]', 'seed=2036', 'optim.batch_size=256'] from sig 4395629c
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:255: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:228: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  return hydra.main(
+[2026-11-18 10:02:37,619][bm._env][WARNING] - Hostname d1011 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+[2026-11-18 10:02:37,693][bm.train][INFO] - For logs, checkpoints and samples, check /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/xps/6ed0bb89.
+[2026-11-18 10:02:37,694][bm.train][INFO] - Caching intermediate data under /courses/CS7150.202710/students/meka.ha/cache.
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/hydra/_internal/hydra.py:119: UserWarning: Future Hydra versions will no longer change working directory at job runtime by default.
+See https://hydra.cc/docs/1.2/upgrades/1.1_to_1.2/changes_to_job_working_dir/ for more information.
+  ret = run_job(
+[[36m11-18 10:02:37[0m][[34mdora.distrib[0m][[32mINFO[0m] - world_size is 1, skipping init.[0m
+[[36m11-18 10:02:37[0m][[34mbm.dataset[0m][[33mWARNING[0m] - Requested 1000 recordings but only found 33[0m
+[[36m11-18 10:02:39[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 6/33 | 7.34 it/sec[0m
+[[36m11-18 10:02:40[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 12/33 | 8.58 it/sec[0m
+[[36m11-18 10:02:41[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 18/33 | 9.16 it/sec[0m
+[[36m11-18 10:02:41[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 24/33 | 9.01 it/sec[0m
+[[36m11-18 10:02:42[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 30/33 | 9.28 it/sec[0m
+[[36m11-18 10:02:42[0m][[34mbm.dataset[0m][[32mINFO[0m] - # Examples (train | valid | test): 26283 | 6154 | 6265[0m
+[[36m11-18 10:02:42[0m][[34mbm.train[0m][[32mINFO[0m] - Model hash: b938bfafa07f08bc13f1d5792e81297f7bc271ea[0m
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/flashy/loggers/tensorboard.py:47: UserWarning: tensorboard package was not found: use pip install tensorboard
+  warnings.warn("tensorboard package was not found: use pip install tensorboard")
+[[36m11-18 10:02:47[0m][[34mbm.solver[0m][[32mINFO[0m] - Fitting scaler. Dataset size=26283 samples.[0m
+[[36m11-18 10:03:04[0m][[34mbm.norm[0m][[32mINFO[0m] - Fitting scalers | 6/33 | 0.41 it/sec[0m
+[[36m11-18 10:03:20[0m][[34mbm.norm[0m][[32mINFO[0m] - Fitting scalers | 12/33 | 0.40 it/sec[0m
+[[36m11-18 10:03:35[0m][[34mbm.norm[0m][[32mINFO[0m] - Fitting scalers | 18/33 | 0.40 it/sec[0m
+[[36m11-18 10:03:51[0m][[34mbm.norm[0m][[32mINFO[0m] - Fitting scalers | 24/33 | 0.39 it/sec[0m
+[[36m11-18 10:04:08[0m][[34mbm.norm[0m][[32mINFO[0m] - Fitting scalers | 30/33 | 0.38 it/sec[0m
+[[36m11-18 10:04:44[0m][[34mbm.norm[0m][[32mINFO[0m] - features collected for norm: torch.Size([2957312, 1024])[0m
+[[36m11-18 10:07:13[0m][[34mbm.solver[0m][[32mINFO[0m] - Scaler cache file /courses/CS7150.202710/students/meka.ha/cache/scaler/9534b6afb8a4dfb3/bf21a9e8fbc5a384.pkl[0m
+[[36m11-18 10:07:38[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 1 | 20/103 | 0.85 it/sec | loss 5.5911[0m
+[[36m11-18 10:07:57[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 1 | 40/103 | 0.95 it/sec | loss 5.5836[0m
+[[36m11-18 10:08:15[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 1 | 60/103 | 0.99 it/sec | loss 5.5767[0m
+[[36m11-18 10:08:34[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 1 | 80/103 | 1.01 it/sec | loss 5.5724[0m
+[[36m11-18 10:08:51[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 1 | 100/103 | 1.03 it/sec | loss 5.5676[0m
+[[36m11-18 10:08:52[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 1 | loss=5.5638 | duration=98.9526[0m
+[[36m11-18 10:09:02[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 1 | 5/25 | 0.61 it/sec | loss 5.5501[0m
+[[36m11-18 10:09:06[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 1 | 10/25 | 0.78 it/sec | loss 5.5493[0m
+[[36m11-18 10:09:11[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 1 | 15/25 | 0.87 it/sec | loss 5.5509[0m
+[[36m11-18 10:09:16[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 1 | 20/25 | 0.90 it/sec | loss 5.5521[0m
+[[36m11-18 10:09:17[0m][[34mbm.solver[0m][[32mINFO[0m] - [1mNew best valid loss 5.4219[0m
+[[36m11-18 10:09:17[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 1 | loss=5.4219 | duration=24.4291[0m
+[[36m11-18 10:09:28[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 5/25 | 0.52 it/sec[0m
+[[36m11-18 10:09:33[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 10/25 | 0.68 it/sec[0m
+[[36m11-18 10:09:38[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 15/25 | 0.76 it/sec[0m
+[[36m11-18 10:09:44[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 20/25 | 0.78 it/sec[0m
+[[36m11-18 10:10:09[0m][[34mbm.wer[0m][[32mINFO[0m] - wer 6265 negatives selected[0m
+[[36m11-18 10:10:40[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 1253/6265 | 44.61 it/sec[0m
+[[36m11-18 10:11:08[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 2506/6265 | 44.39 it/sec[0m
+[[36m11-18 10:11:38[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 3759/6265 | 43.96 it/sec[0m
+[[36m11-18 10:12:07[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 5012/6265 | 43.70 it/sec[0m
+[[36m11-18 10:12:37[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTest Summary | Epoch 1 | wer=97.382% | wer_vocab=72.706% | duration=200.6385[0m
+[[36m11-18 10:12:37[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:13:02[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 2 | 20/103 | 0.87 it/sec | loss 5.5478[0m
+[[36m11-18 10:13:21[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 2 | 40/103 | 0.94 it/sec | loss 5.5591[0m
+[[36m11-18 10:13:40[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 2 | 60/103 | 0.98 it/sec | loss 5.5589[0m
+[[36m11-18 10:13:58[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 2 | 80/103 | 1.02 it/sec | loss 5.5560[0m
+[[36m11-18 10:14:15[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 2 | 100/103 | 1.04 it/sec | loss 5.5543[0m
+[[36m11-18 10:14:16[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 2 | loss=5.5504 | duration=98.4897[0m
+[[36m11-18 10:14:26[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 2 | 5/25 | 0.60 it/sec | loss 5.5621[0m
+[[36m11-18 10:14:31[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 2 | 10/25 | 0.73 it/sec | loss 5.5546[0m
+[[36m11-18 10:14:36[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 2 | 15/25 | 0.83 it/sec | loss 5.5540[0m
+[[36m11-18 10:14:40[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 2 | 20/25 | 0.88 it/sec | loss 5.5542[0m
+[[36m11-18 10:14:41[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 2 | loss=5.4233 | duration=25.0432[0m
+[[36m11-18 10:14:41[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:15:06[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 3 | 20/103 | 0.88 it/sec | loss 5.5486[0m
+[[36m11-18 10:15:24[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 3 | 40/103 | 0.97 it/sec | loss 5.5437[0m
+[[36m11-18 10:15:43[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 3 | 60/103 | 0.99 it/sec | loss 5.5443[0m
+[[36m11-18 10:16:02[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 3 | 80/103 | 1.01 it/sec | loss 5.5438[0m
+[[36m11-18 10:16:21[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 3 | 100/103 | 1.02 it/sec | loss 5.5435[0m
+[[36m11-18 10:16:22[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 3 | loss=5.5390 | duration=100.0404[0m
+[[36m11-18 10:16:33[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 3 | 5/25 | 0.55 it/sec | loss 5.5490[0m
+[[36m11-18 10:16:39[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 3 | 10/25 | 0.66 it/sec | loss 5.5477[0m
+[[36m11-18 10:16:43[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 3 | 15/25 | 0.75 it/sec | loss 5.5472[0m
+[[36m11-18 10:16:48[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 3 | 20/25 | 0.81 it/sec | loss 5.5462[0m
+[[36m11-18 10:16:49[0m][[34mbm.solver[0m][[32mINFO[0m] - [1mNew best valid loss 5.4167[0m
+[[36m11-18 10:16:49[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 3 | loss=5.4167 | duration=27.0287[0m
+[[36m11-18 10:17:00[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 5/25 | 0.54 it/sec[0m
+[[36m11-18 10:17:05[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 10/25 | 0.70 it/sec[0m
+[[36m11-18 10:17:11[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 15/25 | 0.74 it/sec[0m
+[[36m11-18 10:17:16[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 20/25 | 0.78 it/sec[0m
+[[36m11-18 10:17:39[0m][[34mbm.wer[0m][[32mINFO[0m] - wer 6265 negatives selected[0m
+[[36m11-18 10:18:09[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 1253/6265 | 44.73 it/sec[0m
+[[36m11-18 10:18:37[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 2506/6265 | 44.66 it/sec[0m
+[[36m11-18 10:19:06[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 3759/6265 | 44.41 it/sec[0m
+[[36m11-18 10:19:35[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 5012/6265 | 44.12 it/sec[0m
+[[36m11-18 10:20:05[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTest Summary | Epoch 3 | wer=98.947% | wer_vocab=71.157% | duration=195.7817[0m
+[[36m11-18 10:20:05[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:20:32[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 4 | 20/103 | 0.79 it/sec | loss 5.5251[0m
+[[36m11-18 10:20:50[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 4 | 40/103 | 0.91 it/sec | loss 5.5274[0m
+[[36m11-18 10:21:09[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 4 | 60/103 | 0.97 it/sec | loss 5.5288[0m
+[[36m11-18 10:21:27[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 4 | 80/103 | 0.99 it/sec | loss 5.5303[0m
+[[36m11-18 10:21:48[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 4 | 100/103 | 0.99 it/sec | loss 5.5328[0m
+[[36m11-18 10:21:49[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 4 | loss=5.5290 | duration=103.5568[0m
+[[36m11-18 10:22:00[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 4 | 5/25 | 0.57 it/sec | loss 5.5977[0m
+[[36m11-18 10:22:04[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 4 | 10/25 | 0.74 it/sec | loss 5.5793[0m
+[[36m11-18 10:22:09[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 4 | 15/25 | 0.81 it/sec | loss 5.5704[0m
+[[36m11-18 10:22:13[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 4 | 20/25 | 0.87 it/sec | loss 5.5730[0m
+[[36m11-18 10:22:14[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 4 | loss=5.4453 | duration=25.1698[0m
+[[36m11-18 10:22:14[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:22:39[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 5 | 20/103 | 0.87 it/sec | loss 5.5281[0m
+[[36m11-18 10:22:57[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 5 | 40/103 | 0.98 it/sec | loss 5.5254[0m
+[[36m11-18 10:23:15[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 5 | 60/103 | 1.01 it/sec | loss 5.5257[0m
+[[36m11-18 10:23:34[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 5 | 80/103 | 1.03 it/sec | loss 5.5245[0m
+[[36m11-18 10:23:52[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 5 | 100/103 | 1.04 it/sec | loss 5.5263[0m
+[[36m11-18 10:23:53[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 5 | loss=5.5221 | duration=98.5915[0m
+[[36m11-18 10:24:04[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 5 | 5/25 | 0.58 it/sec | loss 5.5515[0m
+[[36m11-18 10:24:09[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 5 | 10/25 | 0.73 it/sec | loss 5.5573[0m
+[[36m11-18 10:24:13[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 5 | 15/25 | 0.82 it/sec | loss 5.5613[0m
+[[36m11-18 10:24:18[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 5 | 20/25 | 0.87 it/sec | loss 5.5635[0m
+[[36m11-18 10:24:19[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 5 | loss=5.4358 | duration=25.2084[0m
+[[36m11-18 10:24:19[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:24:43[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 6 | 20/103 | 0.89 it/sec | loss 5.5163[0m
+[[36m11-18 10:25:00[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 6 | 40/103 | 0.99 it/sec | loss 5.5103[0m
+[[36m11-18 10:25:18[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 6 | 60/103 | 1.03 it/sec | loss 5.5096[0m
+[[36m11-18 10:25:36[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 6 | 80/103 | 1.06 it/sec | loss 5.5101[0m
+[[36m11-18 10:25:54[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 6 | 100/103 | 1.07 it/sec | loss 5.5075[0m
+[[36m11-18 10:25:55[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 6 | loss=5.5033 | duration=95.8627[0m
+[[36m11-18 10:26:05[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 6 | 5/25 | 0.60 it/sec | loss 5.5511[0m
+[[36m11-18 10:26:10[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 6 | 10/25 | 0.75 it/sec | loss 5.5542[0m
+[[36m11-18 10:26:14[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 6 | 15/25 | 0.83 it/sec | loss 5.5533[0m
+[[36m11-18 10:26:19[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 6 | 20/25 | 0.89 it/sec | loss 5.5532[0m
+[[36m11-18 10:26:20[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 6 | loss=5.4244 | duration=24.7943[0m
+[[36m11-18 10:26:20[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:26:45[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 7 | 20/103 | 0.84 it/sec | loss 5.4790[0m
+[[36m11-18 10:27:03[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 7 | 40/103 | 0.96 it/sec | loss 5.4767[0m
+[[36m11-18 10:27:21[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 7 | 60/103 | 1.00 it/sec | loss 5.4701[0m
+[[36m11-18 10:27:39[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 7 | 80/103 | 1.03 it/sec | loss 5.4690[0m
+[[36m11-18 10:27:56[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 7 | 100/103 | 1.06 it/sec | loss 5.4592[0m
+[[36m11-18 10:27:57[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 7 | loss=5.4548 | duration=96.6337[0m
+[[36m11-18 10:28:07[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 7 | 5/25 | 0.61 it/sec | loss 5.5226[0m
+[[36m11-18 10:28:12[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 7 | 10/25 | 0.74 it/sec | loss 5.5400[0m
+[[36m11-18 10:28:16[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 7 | 15/25 | 0.83 it/sec | loss 5.5626[0m
+[[36m11-18 10:28:22[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 7 | 20/25 | 0.85 it/sec | loss 5.5544[0m
+[[36m11-18 10:28:23[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 7 | loss=5.4244 | duration=25.8261[0m
+[[36m11-18 10:28:23[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:28:48[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 8 | 20/103 | 0.85 it/sec | loss 5.3514[0m
+[[36m11-18 10:29:07[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 8 | 40/103 | 0.94 it/sec | loss 5.3139[0m
+[[36m11-18 10:29:26[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 8 | 60/103 | 0.98 it/sec | loss 5.2895[0m
+[[36m11-18 10:29:44[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 8 | 80/103 | 1.01 it/sec | loss 5.2616[0m
+[[36m11-18 10:30:01[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 8 | 100/103 | 1.03 it/sec | loss 5.2403[0m
+[[36m11-18 10:30:02[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 8 | loss=5.2330 | duration=98.8441[0m
+[[36m11-18 10:30:13[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 8 | 5/25 | 0.58 it/sec | loss 5.3474[0m
+[[36m11-18 10:30:17[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 8 | 10/25 | 0.74 it/sec | loss 5.3469[0m
+[[36m11-18 10:30:22[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 8 | 15/25 | 0.82 it/sec | loss 5.3529[0m
+[[36m11-18 10:30:26[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 8 | 20/25 | 0.88 it/sec | loss 5.3461[0m
+[[36m11-18 10:30:28[0m][[34mbm.solver[0m][[32mINFO[0m] - [1mNew best valid loss 5.2207[0m
+[[36m11-18 10:30:28[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 8 | loss=5.2207 | duration=25.3894[0m
+[[36m11-18 10:30:39[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 5/25 | 0.53 it/sec[0m
+[[36m11-18 10:30:44[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 10/25 | 0.66 it/sec[0m
+[[36m11-18 10:30:49[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 15/25 | 0.74 it/sec[0m
+[[36m11-18 10:30:54[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 20/25 | 0.79 it/sec[0m
+[[36m11-18 10:31:16[0m][[34mbm.wer[0m][[32mINFO[0m] - wer 6265 negatives selected[0m
+[[36m11-18 10:31:47[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 1253/6265 | 44.62 it/sec[0m
+[[36m11-18 10:32:15[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 2506/6265 | 44.45 it/sec[0m
+[[36m11-18 10:32:44[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 3759/6265 | 44.25 it/sec[0m
+[[36m11-18 10:33:13[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 5012/6265 | 44.01 it/sec[0m
+[[36m11-18 10:33:43[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTest Summary | Epoch 8 | wer=96.345% | wer_vocab=69.481% | duration=195.1336[0m
+[[36m11-18 10:33:43[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:34:08[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 9 | 20/103 | 0.86 it/sec | loss 5.0414[0m
+[[36m11-18 10:34:27[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 9 | 40/103 | 0.95 it/sec | loss 4.9963[0m
+[[36m11-18 10:34:44[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 9 | 60/103 | 1.01 it/sec | loss 4.9827[0m
+[[36m11-18 10:35:03[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 9 | 80/103 | 1.02 it/sec | loss 4.9441[0m
+[[36m11-18 10:35:21[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 9 | 100/103 | 1.03 it/sec | loss 4.9088[0m
+[[36m11-18 10:35:22[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 9 | loss=4.9000 | duration=98.8460[0m
+[[36m11-18 10:35:33[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 9 | 5/25 | 0.55 it/sec | loss 5.1644[0m
+[[36m11-18 10:35:38[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 9 | 10/25 | 0.70 it/sec | loss 5.1756[0m
+[[36m11-18 10:35:43[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 9 | 15/25 | 0.78 it/sec | loss 5.1796[0m
+[[36m11-18 10:35:48[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 9 | 20/25 | 0.83 it/sec | loss 5.1630[0m
+[[36m11-18 10:35:49[0m][[34mbm.solver[0m][[32mINFO[0m] - [1mNew best valid loss 5.0440[0m
+[[36m11-18 10:35:49[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 9 | loss=5.0440 | duration=26.4466[0m
+[[36m11-18 10:35:59[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 5/25 | 0.58 it/sec[0m
+[[36m11-18 10:36:04[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 10/25 | 0.72 it/sec[0m
+[[36m11-18 10:36:09[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 15/25 | 0.78 it/sec[0m
+[[36m11-18 10:36:14[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 20/25 | 0.83 it/sec[0m
+[[36m11-18 10:36:35[0m][[34mbm.wer[0m][[32mINFO[0m] - wer 6265 negatives selected[0m
+[[36m11-18 10:37:06[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 1253/6265 | 44.75 it/sec[0m
+[[36m11-18 10:37:34[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 2506/6265 | 44.50 it/sec[0m
+[[36m11-18 10:38:03[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 3759/6265 | 44.28 it/sec[0m
+[[36m11-18 10:38:32[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 5012/6265 | 44.03 it/sec[0m
+[[36m11-18 10:39:02[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTest Summary | Epoch 9 | wer=95.451% | wer_vocab=66.321% | duration=192.9306[0m
+[[36m11-18 10:39:02[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:39:27[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 10 | 20/103 | 0.85 it/sec | loss 4.6454[0m
+[[36m11-18 10:39:47[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 10 | 40/103 | 0.93 it/sec | loss 4.6258[0m
+[[36m11-18 10:40:05[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 10 | 60/103 | 0.97 it/sec | loss 4.6587[0m
+[[36m11-18 10:40:24[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 10 | 80/103 | 0.99 it/sec | loss 4.6449[0m
+[[36m11-18 10:40:43[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 10 | 100/103 | 1.01 it/sec | loss 4.7192[0m
+[[36m11-18 10:40:44[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 10 | loss=4.7291 | duration=101.4843[0m
+[[36m11-18 10:40:55[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 10 | 5/25 | 0.52 it/sec | loss 5.4207[0m
+[[36m11-18 10:41:00[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 10 | 10/25 | 0.66 it/sec | loss 5.4503[0m
+[[36m11-18 10:41:06[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 10 | 15/25 | 0.73 it/sec | loss 5.4531[0m
+[[36m11-18 10:41:11[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 10 | 20/25 | 0.79 it/sec | loss 5.4877[0m
+[[36m11-18 10:41:11[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 10 | loss=5.3597 | duration=27.7476[0m
+[[36m11-18 10:41:11[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:41:38[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 11 | 20/103 | 0.82 it/sec | loss 5.2149[0m
+[[36m11-18 10:41:56[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 11 | 40/103 | 0.93 it/sec | loss 5.0565[0m
+[[36m11-18 10:42:15[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 11 | 60/103 | 0.98 it/sec | loss 5.0065[0m
+[[36m11-18 10:42:33[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 11 | 80/103 | 1.00 it/sec | loss 4.9894[0m
+[[36m11-18 10:42:52[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 11 | 100/103 | 1.01 it/sec | loss 4.9321[0m
+[[36m11-18 10:42:53[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 11 | loss=4.9234 | duration=100.8018[0m
+[[36m11-18 10:43:04[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 11 | 5/25 | 0.56 it/sec | loss 5.5088[0m
+[[36m11-18 10:43:09[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 11 | 10/25 | 0.71 it/sec | loss 5.5077[0m
+[[36m11-18 10:43:13[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 11 | 15/25 | 0.78 it/sec | loss 5.5146[0m
+[[36m11-18 10:43:18[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 11 | 20/25 | 0.83 it/sec | loss 5.5138[0m
+[[36m11-18 10:43:19[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 11 | loss=5.3733 | duration=26.4214[0m
+[[36m11-18 10:43:19[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:43:47[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 12 | 20/103 | 0.78 it/sec | loss 4.9135[0m
+[[36m11-18 10:44:06[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 12 | 40/103 | 0.89 it/sec | loss 5.1376[0m
+[[36m11-18 10:44:25[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 12 | 60/103 | 0.94 it/sec | loss 5.2408[0m
+[[36m11-18 10:44:44[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 12 | 80/103 | 0.97 it/sec | loss 5.5139[0m
+[[36m11-18 10:45:03[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 12 | 100/103 | 0.98 it/sec | loss 5.5379[0m
+[[36m11-18 10:45:04[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 12 | loss=5.5375 | duration=103.8270[0m
+[[36m11-18 10:45:14[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 12 | 5/25 | 0.57 it/sec | loss 5.5116[0m
+[[36m11-18 10:45:19[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 12 | 10/25 | 0.71 it/sec | loss 5.5038[0m
+[[36m11-18 10:45:24[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 12 | 15/25 | 0.78 it/sec | loss 5.5061[0m
+[[36m11-18 10:45:29[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 12 | 20/25 | 0.83 it/sec | loss 5.5037[0m
+[[36m11-18 10:45:30[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 12 | loss=5.3740 | duration=26.5555[0m
+[[36m11-18 10:45:30[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:45:57[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 13 | 20/103 | 0.81 it/sec | loss 5.5463[0m
+[[36m11-18 10:46:18[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 13 | 40/103 | 0.88 it/sec | loss 5.5921[0m
+[[36m11-18 10:46:40[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 13 | 60/103 | 0.89 it/sec | loss 5.8176[0m
+[[36m11-18 10:47:02[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 13 | 80/103 | 0.89 it/sec | loss 5.8817[0m
+[[36m11-18 10:47:22[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 13 | 100/103 | 0.91 it/sec | loss 5.9373[0m
+[[36m11-18 10:47:23[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 13 | loss=5.9260 | duration=111.9475[0m
+[[36m11-18 10:47:35[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 13 | 5/25 | 0.50 it/sec | loss 5.5599[0m
+[[36m11-18 10:47:40[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 13 | 10/25 | 0.64 it/sec | loss 5.5641[0m
+[[36m11-18 10:47:46[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 13 | 15/25 | 0.70 it/sec | loss 5.5649[0m
+[[36m11-18 10:47:50[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 13 | 20/25 | 0.77 it/sec | loss 5.5665[0m
+[[36m11-18 10:47:52[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 13 | loss=5.4332 | duration=28.6491[0m
+[[36m11-18 10:47:52[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:48:18[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 14 | 20/103 | 0.82 it/sec | loss 5.5891[0m
+[[36m11-18 10:48:38[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 14 | 40/103 | 0.90 it/sec | loss 5.5692[0m
+[[36m11-18 10:48:57[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 14 | 60/103 | 0.95 it/sec | loss 5.6192[0m
+[[36m11-18 10:49:16[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 14 | 80/103 | 0.96 it/sec | loss 5.7885[0m
+[[36m11-18 10:49:35[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 14 | 100/103 | 0.98 it/sec | loss 5.9119[0m
+[[36m11-18 10:49:36[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 14 | loss=5.9041 | duration=104.0963[0m
+[[36m11-18 10:49:47[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 14 | 5/25 | 0.55 it/sec | loss 5.7070[0m
+[[36m11-18 10:49:53[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 14 | 10/25 | 0.67 it/sec | loss 5.6693[0m
+[[36m11-18 10:49:58[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 14 | 15/25 | 0.75 it/sec | loss 5.6661[0m
+[[36m11-18 10:50:03[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 14 | 20/25 | 0.79 it/sec | loss 5.6754[0m
+[[36m11-18 10:50:04[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 14 | loss=5.5359 | duration=27.5990[0m
+[[36m11-18 10:50:04[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:50:31[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 15 | 20/103 | 0.79 it/sec | loss 5.9799[0m
+[[36m11-18 10:50:50[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 15 | 40/103 | 0.90 it/sec | loss 5.8381[0m
+[[36m11-18 10:51:11[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 15 | 60/103 | 0.92 it/sec | loss 5.6962[0m
+[[36m11-18 10:51:30[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 15 | 80/103 | 0.94 it/sec | loss 5.6012[0m
+[[36m11-18 10:51:49[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 15 | 100/103 | 0.97 it/sec | loss 5.5379[0m
+[[36m11-18 10:51:50[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 15 | loss=5.5286 | duration=105.7317[0m
+[[36m11-18 10:52:01[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 15 | 5/25 | 0.55 it/sec | loss 5.3681[0m
+[[36m11-18 10:52:06[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 15 | 10/25 | 0.70 it/sec | loss 5.3601[0m
+[[36m11-18 10:52:12[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 15 | 15/25 | 0.74 it/sec | loss 5.3637[0m
+[[36m11-18 10:52:17[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 15 | 20/25 | 0.80 it/sec | loss 5.3695[0m
+[[36m11-18 10:52:18[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 15 | loss=5.2405 | duration=27.4046[0m
+[[36m11-18 10:52:18[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:52:44[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 16 | 20/103 | 0.81 it/sec | loss 5.2331[0m
+[[36m11-18 10:53:04[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 16 | 40/103 | 0.90 it/sec | loss 5.1952[0m
+[[36m11-18 10:53:23[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 16 | 60/103 | 0.95 it/sec | loss 5.2325[0m
+[[36m11-18 10:53:41[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 16 | 80/103 | 0.98 it/sec | loss 5.2562[0m
+[[36m11-18 10:54:00[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 16 | 100/103 | 1.00 it/sec | loss 5.2392[0m
+[[36m11-18 10:54:01[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 16 | loss=5.2242 | duration=102.1552[0m
+[[36m11-18 10:54:11[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 16 | 5/25 | 0.56 it/sec | loss 5.2291[0m
+[[36m11-18 10:54:16[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 16 | 10/25 | 0.71 it/sec | loss 5.2354[0m
+[[36m11-18 10:54:21[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 16 | 15/25 | 0.79 it/sec | loss 5.2410[0m
+[[36m11-18 10:54:26[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 16 | 20/25 | 0.83 it/sec | loss 5.2420[0m
+[[36m11-18 10:54:27[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 16 | loss=5.1089 | duration=26.3256[0m
+[[36m11-18 10:54:27[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 10:54:53[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 17 | 20/103 | 0.82 it/sec | loss 4.9912[0m
+[[36m11-18 10:55:13[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 17 | 40/103 | 0.91 it/sec | loss 5.0278[0m
+[[36m11-18 10:55:32[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 17 | 60/103 | 0.95 it/sec | loss 4.9724[0m
+[[36m11-18 10:55:52[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 17 | 80/103 | 0.97 it/sec | loss 4.9318[0m
+[[36m11-18 10:56:10[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 17 | 100/103 | 0.98 it/sec | loss 4.9166[0m
+[[36m11-18 10:56:11[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 17 | loss=4.9088 | duration=103.7806[0m
+[[36m11-18 10:56:23[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 17 | 5/25 | 0.53 it/sec | loss 5.1762[0m
+[[36m11-18 10:56:28[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 17 | 10/25 | 0.65 it/sec | loss 5.1824[0m
+[[36m11-18 10:56:33[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 17 | 15/25 | 0.74 it/sec | loss 5.1800[0m
+[[36m11-18 10:56:38[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 17 | 20/25 | 0.79 it/sec | loss 5.1764[0m
+[[36m11-18 10:56:39[0m][[34mbm.solver[0m][[32mINFO[0m] - [1mNew best valid loss 5.0384[0m
+[[36m11-18 10:56:39[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 17 | loss=5.0384 | duration=27.5752[0m
+[[36m11-18 10:56:51[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 5/25 | 0.49 it/sec[0m
+[[36m11-18 10:56:57[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 10/25 | 0.62 it/sec[0m
+[[36m11-18 10:57:02[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 15/25 | 0.70 it/sec[0m
+[[36m11-18 10:57:07[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 20/25 | 0.76 it/sec[0m
+[[36m11-18 10:57:28[0m][[34mbm.wer[0m][[32mINFO[0m] - wer 6265 negatives selected[0m
+[[36m11-18 10:57:59[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 1253/6265 | 44.73 it/sec[0m
+[[36m11-18 10:58:27[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 2506/6265 | 44.73 it/sec[0m
+[[36m11-18 10:58:55[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 3759/6265 | 44.73 it/sec[0m
+[[36m11-18 10:59:23[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 5012/6265 | 44.58 it/sec[0m
+[[36m11-18 10:59:53[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTest Summary | Epoch 17 | wer=94.477% | wer_vocab=66.225% | duration=194.0984[0m
+[[36m11-18 10:59:53[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:00:19[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 18 | 20/103 | 0.84 it/sec | loss 4.6090[0m
+[[36m11-18 11:00:38[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 18 | 40/103 | 0.93 it/sec | loss 4.7488[0m
+[[36m11-18 11:00:57[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 18 | 60/103 | 0.97 it/sec | loss 4.7680[0m
+[[36m11-18 11:01:16[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 18 | 80/103 | 0.98 it/sec | loss 4.7689[0m
+[[36m11-18 11:01:35[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 18 | 100/103 | 0.99 it/sec | loss 4.7515[0m
+[[36m11-18 11:01:37[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 18 | loss=4.7517 | duration=103.0043[0m
+[[36m11-18 11:01:48[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 18 | 5/25 | 0.55 it/sec | loss 5.0532[0m
+[[36m11-18 11:01:52[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 18 | 10/25 | 0.70 it/sec | loss 5.0636[0m
+[[36m11-18 11:01:57[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 18 | 15/25 | 0.78 it/sec | loss 5.0740[0m
+[[36m11-18 11:02:02[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 18 | 20/25 | 0.84 it/sec | loss 5.0718[0m
+[[36m11-18 11:02:03[0m][[34mbm.solver[0m][[32mINFO[0m] - [1mNew best valid loss 4.9348[0m
+[[36m11-18 11:02:03[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 18 | loss=4.9348 | duration=26.2653[0m
+[[36m11-18 11:02:14[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 5/25 | 0.54 it/sec[0m
+[[36m11-18 11:02:19[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 10/25 | 0.68 it/sec[0m
+[[36m11-18 11:02:24[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 15/25 | 0.76 it/sec[0m
+[[36m11-18 11:02:29[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 20/25 | 0.81 it/sec[0m
+[[36m11-18 11:02:50[0m][[34mbm.wer[0m][[32mINFO[0m] - wer 6265 negatives selected[0m
+[[36m11-18 11:03:21[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 1253/6265 | 44.76 it/sec[0m
+[[36m11-18 11:03:49[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 2506/6265 | 44.70 it/sec[0m
+[[36m11-18 11:04:17[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 3759/6265 | 44.41 it/sec[0m
+[[36m11-18 11:04:46[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 5012/6265 | 44.13 it/sec[0m
+[[36m11-18 11:05:16[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTest Summary | Epoch 18 | wer=94.110% | wer_vocab=64.374% | duration=193.1520[0m
+[[36m11-18 11:05:16[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:05:41[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 19 | 20/103 | 0.85 it/sec | loss 4.4729[0m
+[[36m11-18 11:06:01[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 19 | 40/103 | 0.92 it/sec | loss 4.4648[0m
+[[36m11-18 11:06:22[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 19 | 60/103 | 0.94 it/sec | loss 4.5822[0m
+[[36m11-18 11:06:42[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 19 | 80/103 | 0.95 it/sec | loss 4.5829[0m
+[[36m11-18 11:07:02[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 19 | 100/103 | 0.96 it/sec | loss 4.5386[0m
+[[36m11-18 11:07:04[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 19 | loss=4.5303 | duration=106.8590[0m
+[[36m11-18 11:07:16[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 19 | 5/25 | 0.48 it/sec | loss 4.9576[0m
+[[36m11-18 11:07:22[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 19 | 10/25 | 0.61 it/sec | loss 4.9510[0m
+[[36m11-18 11:07:27[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 19 | 15/25 | 0.68 it/sec | loss 4.9636[0m
+[[36m11-18 11:07:32[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 19 | 20/25 | 0.73 it/sec | loss 4.9821[0m
+[[36m11-18 11:07:33[0m][[34mbm.solver[0m][[32mINFO[0m] - [1mNew best valid loss 4.8656[0m
+[[36m11-18 11:07:33[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 19 | loss=4.8656 | duration=29.9646[0m
+[[36m11-18 11:07:46[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 5/25 | 0.50 it/sec[0m
+[[36m11-18 11:07:51[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 10/25 | 0.62 it/sec[0m
+[[36m11-18 11:07:56[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 15/25 | 0.72 it/sec[0m
+[[36m11-18 11:08:01[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 20/25 | 0.76 it/sec[0m
+[[36m11-18 11:08:23[0m][[34mbm.wer[0m][[32mINFO[0m] - wer 6265 negatives selected[0m
+[[36m11-18 11:08:56[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 1253/6265 | 43.79 it/sec[0m
+[[36m11-18 11:09:25[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 2506/6265 | 43.81 it/sec[0m
+[[36m11-18 11:09:53[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 3759/6265 | 43.81 it/sec[0m
+[[36m11-18 11:10:22[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 5012/6265 | 43.67 it/sec[0m
+[[36m11-18 11:10:52[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTest Summary | Epoch 19 | wer=93.392% | wer_vocab=62.602% | duration=198.6381[0m
+[[36m11-18 11:10:52[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:11:21[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 20 | 20/103 | 0.75 it/sec | loss 4.4901[0m
+[[36m11-18 11:11:41[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 20 | 40/103 | 0.85 it/sec | loss 4.4356[0m
+[[36m11-18 11:12:02[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 20 | 60/103 | 0.89 it/sec | loss 4.3719[0m
+[[36m11-18 11:12:21[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 20 | 80/103 | 0.92 it/sec | loss 4.3197[0m
+[[36m11-18 11:12:42[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 20 | 100/103 | 0.93 it/sec | loss 4.2977[0m
+[[36m11-18 11:12:43[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 20 | loss=4.2885 | duration=110.2596[0m
+[[36m11-18 11:12:55[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 20 | 5/25 | 0.50 it/sec | loss 4.9869[0m
+[[36m11-18 11:13:01[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 20 | 10/25 | 0.63 it/sec | loss 4.9569[0m
+[[36m11-18 11:13:06[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 20 | 15/25 | 0.70 it/sec | loss 4.9665[0m
+[[36m11-18 11:13:12[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 20 | 20/25 | 0.74 it/sec | loss 4.9787[0m
+[[36m11-18 11:13:13[0m][[34mbm.solver[0m][[32mINFO[0m] - [1mNew best valid loss 4.8593[0m
+[[36m11-18 11:13:13[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 20 | loss=4.8593 | duration=29.7193[0m
+[[36m11-18 11:13:26[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 5/25 | 0.48 it/sec[0m
+[[36m11-18 11:13:32[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 10/25 | 0.59 it/sec[0m
+[[36m11-18 11:13:38[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 15/25 | 0.65 it/sec[0m
+[[36m11-18 11:13:43[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 20/25 | 0.70 it/sec[0m
+[[36m11-18 11:14:04[0m][[34mbm.wer[0m][[32mINFO[0m] - wer 6265 negatives selected[0m
+[[36m11-18 11:14:35[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 1253/6265 | 44.73 it/sec[0m
+[[36m11-18 11:15:03[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 2506/6265 | 44.53 it/sec[0m
+[[36m11-18 11:15:32[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 3759/6265 | 44.28 it/sec[0m
+[[36m11-18 11:16:01[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 5012/6265 | 44.03 it/sec[0m
+[[36m11-18 11:16:31[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTest Summary | Epoch 20 | wer=93.711% | wer_vocab=63.911% | duration=198.0176[0m
+[[36m11-18 11:16:31[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:16:59[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 21 | 20/103 | 0.77 it/sec | loss 4.1616[0m
+[[36m11-18 11:17:19[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 21 | 40/103 | 0.86 it/sec | loss 4.1424[0m
+[[36m11-18 11:17:40[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 21 | 60/103 | 0.90 it/sec | loss 4.2665[0m
+[[36m11-18 11:17:59[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 21 | 80/103 | 0.92 it/sec | loss 4.2878[0m
+[[36m11-18 11:18:19[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 21 | 100/103 | 0.95 it/sec | loss 4.2890[0m
+[[36m11-18 11:18:20[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 21 | loss=4.2818 | duration=107.9787[0m
+[[36m11-18 11:18:31[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 21 | 5/25 | 0.55 it/sec | loss 4.9210[0m
+[[36m11-18 11:18:35[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 21 | 10/25 | 0.71 it/sec | loss 4.9590[0m
+[[36m11-18 11:18:40[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 21 | 15/25 | 0.80 it/sec | loss 4.9351[0m
+[[36m11-18 11:18:45[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 21 | 20/25 | 0.84 it/sec | loss 4.9309[0m
+[[36m11-18 11:18:46[0m][[34mbm.solver[0m][[32mINFO[0m] - [1mNew best valid loss 4.8447[0m
+[[36m11-18 11:18:46[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 21 | loss=4.8447 | duration=26.1694[0m
+[[36m11-18 11:18:57[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 5/25 | 0.53 it/sec[0m
+[[36m11-18 11:19:02[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 10/25 | 0.68 it/sec[0m
+[[36m11-18 11:19:07[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 15/25 | 0.75 it/sec[0m
+[[36m11-18 11:19:13[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 20/25 | 0.78 it/sec[0m
+[[36m11-18 11:19:34[0m][[34mbm.wer[0m][[32mINFO[0m] - wer 6265 negatives selected[0m
+[[36m11-18 11:20:04[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 1253/6265 | 44.74 it/sec[0m
+[[36m11-18 11:20:33[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 2506/6265 | 44.74 it/sec[0m
+[[36m11-18 11:21:01[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 3759/6265 | 44.73 it/sec[0m
+[[36m11-18 11:21:29[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 5012/6265 | 44.37 it/sec[0m
+[[36m11-18 11:21:59[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTest Summary | Epoch 21 | wer=93.360% | wer_vocab=62.283% | duration=193.6679[0m
+[[36m11-18 11:21:59[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:22:27[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 22 | 20/103 | 0.79 it/sec | loss 4.0906[0m
+[[36m11-18 11:22:46[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 22 | 40/103 | 0.89 it/sec | loss 4.0542[0m
+[[36m11-18 11:23:05[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 22 | 60/103 | 0.94 it/sec | loss 4.0295[0m
+[[36m11-18 11:23:25[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 22 | 80/103 | 0.96 it/sec | loss 4.0476[0m
+[[36m11-18 11:23:43[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 22 | 100/103 | 0.98 it/sec | loss 4.0560[0m
+[[36m11-18 11:23:44[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 22 | loss=4.0488 | duration=103.9403[0m
+[[36m11-18 11:23:55[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 22 | 5/25 | 0.57 it/sec | loss 5.0055[0m
+[[36m11-18 11:23:59[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 22 | 10/25 | 0.74 it/sec | loss 5.0255[0m
+[[36m11-18 11:24:03[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 22 | 15/25 | 0.83 it/sec | loss 5.0373[0m
+[[36m11-18 11:24:08[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 22 | 20/25 | 0.87 it/sec | loss 5.0455[0m
+[[36m11-18 11:24:09[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 22 | loss=4.9307 | duration=25.2959[0m
+[[36m11-18 11:24:09[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:24:35[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 23 | 20/103 | 0.85 it/sec | loss 3.8529[0m
+[[36m11-18 11:24:53[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 23 | 40/103 | 0.94 it/sec | loss 3.8387[0m
+[[36m11-18 11:25:12[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 23 | 60/103 | 0.99 it/sec | loss 3.8926[0m
+[[36m11-18 11:25:30[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 23 | 80/103 | 1.01 it/sec | loss 3.8938[0m
+[[36m11-18 11:25:48[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 23 | 100/103 | 1.03 it/sec | loss 3.8883[0m
+[[36m11-18 11:25:49[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 23 | loss=3.8801 | duration=99.4741[0m
+[[36m11-18 11:25:59[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 23 | 5/25 | 0.61 it/sec | loss 4.9481[0m
+[[36m11-18 11:26:04[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 23 | 10/25 | 0.76 it/sec | loss 4.9737[0m
+[[36m11-18 11:26:09[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 23 | 15/25 | 0.83 it/sec | loss 4.9707[0m
+[[36m11-18 11:26:14[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 23 | 20/25 | 0.87 it/sec | loss 4.9593[0m
+[[36m11-18 11:26:15[0m][[34mbm.solver[0m][[32mINFO[0m] - [1mNew best valid loss 4.8119[0m
+[[36m11-18 11:26:15[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 23 | loss=4.8119 | duration=25.3622[0m
+[[36m11-18 11:26:26[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 5/25 | 0.52 it/sec[0m
+[[36m11-18 11:26:32[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 10/25 | 0.65 it/sec[0m
+[[36m11-18 11:26:37[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 15/25 | 0.73 it/sec[0m
+[[36m11-18 11:26:42[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 20/25 | 0.77 it/sec[0m
+[[36m11-18 11:27:03[0m][[34mbm.wer[0m][[32mINFO[0m] - wer 6265 negatives selected[0m
+[[36m11-18 11:27:34[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 1253/6265 | 44.77 it/sec[0m
+[[36m11-18 11:28:02[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 2506/6265 | 44.77 it/sec[0m
+[[36m11-18 11:28:30[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 3759/6265 | 44.57 it/sec[0m
+[[36m11-18 11:28:59[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 5012/6265 | 44.26 it/sec[0m
+[[36m11-18 11:29:29[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTest Summary | Epoch 23 | wer=93.871% | wer_vocab=63.464% | duration=194.4019[0m
+[[36m11-18 11:29:29[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:29:55[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 24 | 20/103 | 0.84 it/sec | loss 3.7185[0m
+[[36m11-18 11:30:13[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 24 | 40/103 | 0.95 it/sec | loss 3.6649[0m
+[[36m11-18 11:30:32[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 24 | 60/103 | 0.99 it/sec | loss 3.6503[0m
+[[36m11-18 11:30:50[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 24 | 80/103 | 1.01 it/sec | loss 3.6495[0m
+[[36m11-18 11:31:09[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 24 | 100/103 | 1.01 it/sec | loss 3.6456[0m
+[[36m11-18 11:31:11[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 24 | loss=3.6448 | duration=101.0084[0m
+[[36m11-18 11:31:21[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 24 | 5/25 | 0.58 it/sec | loss 5.0462[0m
+[[36m11-18 11:31:26[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 24 | 10/25 | 0.74 it/sec | loss 5.0293[0m
+[[36m11-18 11:31:30[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 24 | 15/25 | 0.82 it/sec | loss 5.0286[0m
+[[36m11-18 11:31:35[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 24 | 20/25 | 0.88 it/sec | loss 5.0325[0m
+[[36m11-18 11:31:36[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 24 | loss=4.9086 | duration=24.9580[0m
+[[36m11-18 11:31:36[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:32:02[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 25 | 20/103 | 0.83 it/sec | loss 3.4593[0m
+[[36m11-18 11:32:21[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 25 | 40/103 | 0.93 it/sec | loss 3.4911[0m
+[[36m11-18 11:32:40[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 25 | 60/103 | 0.97 it/sec | loss 3.4756[0m
+[[36m11-18 11:32:59[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 25 | 80/103 | 0.98 it/sec | loss 3.4589[0m
+[[36m11-18 11:33:18[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 25 | 100/103 | 0.99 it/sec | loss 3.4813[0m
+[[36m11-18 11:33:19[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 25 | loss=3.4900 | duration=103.0236[0m
+[[36m11-18 11:33:30[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 25 | 5/25 | 0.55 it/sec | loss 5.0301[0m
+[[36m11-18 11:33:36[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 25 | 10/25 | 0.67 it/sec | loss 5.0410[0m
+[[36m11-18 11:33:41[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 25 | 15/25 | 0.74 it/sec | loss 5.0552[0m
+[[36m11-18 11:33:46[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 25 | 20/25 | 0.79 it/sec | loss 5.0559[0m
+[[36m11-18 11:33:47[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 25 | loss=4.9443 | duration=27.8303[0m
+[[36m11-18 11:33:47[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:34:14[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 26 | 20/103 | 0.81 it/sec | loss 3.8411[0m
+[[36m11-18 11:34:34[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 26 | 40/103 | 0.89 it/sec | loss 3.6335[0m
+[[36m11-18 11:34:55[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 26 | 60/103 | 0.91 it/sec | loss 3.5144[0m
+[[36m11-18 11:35:15[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 26 | 80/103 | 0.92 it/sec | loss 3.4610[0m
+[[36m11-18 11:35:36[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 26 | 100/103 | 0.94 it/sec | loss 3.4179[0m
+[[36m11-18 11:35:37[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 26 | loss=3.4201 | duration=109.1313[0m
+[[36m11-18 11:35:48[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 26 | 5/25 | 0.53 it/sec | loss 5.1901[0m
+[[36m11-18 11:35:53[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 26 | 10/25 | 0.70 it/sec | loss 5.1936[0m
+[[36m11-18 11:35:58[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 26 | 15/25 | 0.75 it/sec | loss 5.1965[0m
+[[36m11-18 11:36:04[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 26 | 20/25 | 0.79 it/sec | loss 5.2065[0m
+[[36m11-18 11:36:05[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 26 | loss=5.0706 | duration=27.7535[0m
+[[36m11-18 11:36:05[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:36:33[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 27 | 20/103 | 0.75 it/sec | loss 3.1459[0m
+[[36m11-18 11:36:55[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 27 | 40/103 | 0.82 it/sec | loss 3.1240[0m
+[[36m11-18 11:37:17[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 27 | 60/103 | 0.85 it/sec | loss 3.1674[0m
+[[36m11-18 11:37:38[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 27 | 80/103 | 0.88 it/sec | loss 3.1624[0m
+[[36m11-18 11:37:57[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 27 | 100/103 | 0.91 it/sec | loss 3.2051[0m
+[[36m11-18 11:37:58[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 27 | loss=3.2179 | duration=112.5776[0m
+[[36m11-18 11:38:10[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 27 | 5/25 | 0.51 it/sec | loss 5.0768[0m
+[[36m11-18 11:38:15[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 27 | 10/25 | 0.65 it/sec | loss 5.0860[0m
+[[36m11-18 11:38:20[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 27 | 15/25 | 0.73 it/sec | loss 5.0794[0m
+[[36m11-18 11:38:25[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 27 | 20/25 | 0.78 it/sec | loss 5.0798[0m
+[[36m11-18 11:38:26[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 27 | loss=4.9461 | duration=27.8937[0m
+[[36m11-18 11:38:26[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:38:53[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 28 | 20/103 | 0.79 it/sec | loss 3.8677[0m
+[[36m11-18 11:39:12[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 28 | 40/103 | 0.90 it/sec | loss 3.7696[0m
+[[36m11-18 11:39:30[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 28 | 60/103 | 0.96 it/sec | loss 3.6552[0m
+[[36m11-18 11:39:50[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 28 | 80/103 | 0.97 it/sec | loss 3.5336[0m
+[[36m11-18 11:40:09[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 28 | 100/103 | 0.98 it/sec | loss 3.4485[0m
+[[36m11-18 11:40:10[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 28 | loss=3.4365 | duration=103.8499[0m
+[[36m11-18 11:40:21[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 28 | 5/25 | 0.56 it/sec | loss 5.2428[0m
+[[36m11-18 11:40:26[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 28 | 10/25 | 0.72 it/sec | loss 5.2054[0m
+[[36m11-18 11:40:30[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 28 | 15/25 | 0.79 it/sec | loss 5.1966[0m
+[[36m11-18 11:40:35[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 28 | 20/25 | 0.85 it/sec | loss 5.1975[0m
+[[36m11-18 11:40:36[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 28 | loss=5.0625 | duration=25.8140[0m
+[[36m11-18 11:40:36[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:41:01[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 29 | 20/103 | 0.87 it/sec | loss 2.8863[0m
+[[36m11-18 11:41:20[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 29 | 40/103 | 0.93 it/sec | loss 2.8570[0m
+[[36m11-18 11:41:40[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 29 | 60/103 | 0.95 it/sec | loss 2.8793[0m
+[[36m11-18 11:41:59[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 29 | 80/103 | 0.98 it/sec | loss 2.8678[0m
+[[36m11-18 11:42:19[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 29 | 100/103 | 0.99 it/sec | loss 2.8596[0m
+[[36m11-18 11:42:20[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 29 | loss=2.8519 | duration=103.3463[0m
+[[36m11-18 11:42:31[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 29 | 5/25 | 0.55 it/sec | loss 5.1838[0m
+[[36m11-18 11:42:35[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 29 | 10/25 | 0.71 it/sec | loss 5.1735[0m
+[[36m11-18 11:42:41[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 29 | 15/25 | 0.77 it/sec | loss 5.1699[0m
+[[36m11-18 11:42:46[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 29 | 20/25 | 0.82 it/sec | loss 5.1846[0m
+[[36m11-18 11:42:47[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 29 | loss=5.0436 | duration=26.8428[0m
+[[36m11-18 11:42:47[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:43:12[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 30 | 20/103 | 0.85 it/sec | loss 2.6661[0m
+[[36m11-18 11:43:31[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 30 | 40/103 | 0.94 it/sec | loss 2.6413[0m
+[[36m11-18 11:43:50[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 30 | 60/103 | 0.98 it/sec | loss 2.6269[0m
+[[36m11-18 11:44:09[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 30 | 80/103 | 0.99 it/sec | loss 2.6137[0m
+[[36m11-18 11:44:27[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 30 | 100/103 | 1.02 it/sec | loss 2.6172[0m
+[[36m11-18 11:44:28[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 30 | loss=2.6194 | duration=100.6408[0m
+[[36m11-18 11:44:38[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 30 | 5/25 | 0.61 it/sec | loss 5.1890[0m
+[[36m11-18 11:44:43[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 30 | 10/25 | 0.74 it/sec | loss 5.1729[0m
+[[36m11-18 11:44:47[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 30 | 15/25 | 0.84 it/sec | loss 5.1932[0m
+[[36m11-18 11:44:51[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 30 | 20/25 | 0.89 it/sec | loss 5.1887[0m
+[[36m11-18 11:44:53[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 30 | loss=5.0656 | duration=24.9193[0m
+[[36m11-18 11:44:53[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:45:19[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 31 | 20/103 | 0.81 it/sec | loss 2.7820[0m
+[[36m11-18 11:45:39[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 31 | 40/103 | 0.90 it/sec | loss 3.2727[0m
+[[36m11-18 11:46:00[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 31 | 60/103 | 0.91 it/sec | loss 3.2279[0m
+[[36m11-18 11:46:22[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 31 | 80/103 | 0.91 it/sec | loss 3.1458[0m
+[[36m11-18 11:46:42[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 31 | 100/103 | 0.93 it/sec | loss 3.0476[0m
+[[36m11-18 11:46:43[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 31 | loss=3.0348 | duration=109.6596[0m
+[[36m11-18 11:46:54[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 31 | 5/25 | 0.54 it/sec | loss 5.2791[0m
+[[36m11-18 11:46:59[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 31 | 10/25 | 0.67 it/sec | loss 5.2797[0m
+[[36m11-18 11:47:04[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 31 | 15/25 | 0.75 it/sec | loss 5.2749[0m
+[[36m11-18 11:47:09[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 31 | 20/25 | 0.81 it/sec | loss 5.2782[0m
+[[36m11-18 11:47:10[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 31 | loss=5.1430 | duration=27.1878[0m
+[[36m11-18 11:47:10[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:47:39[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 32 | 20/103 | 0.74 it/sec | loss 2.3190[0m
+[[36m11-18 11:47:58[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 32 | 40/103 | 0.87 it/sec | loss 2.2805[0m
+[[36m11-18 11:48:17[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 32 | 60/103 | 0.93 it/sec | loss 2.2922[0m
+[[36m11-18 11:48:36[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 32 | 80/103 | 0.95 it/sec | loss 2.2890[0m
+[[36m11-18 11:48:53[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 32 | 100/103 | 0.98 it/sec | loss 2.2825[0m
+[[36m11-18 11:48:55[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 32 | loss=2.2859 | duration=103.8770[0m
+[[36m11-18 11:49:05[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 32 | 5/25 | 0.61 it/sec | loss 5.2245[0m
+[[36m11-18 11:49:09[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 32 | 10/25 | 0.76 it/sec | loss 5.2129[0m
+[[36m11-18 11:49:14[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 32 | 15/25 | 0.81 it/sec | loss 5.2139[0m
+[[36m11-18 11:49:19[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 32 | 20/25 | 0.87 it/sec | loss 5.2299[0m
+[[36m11-18 11:49:20[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 32 | loss=5.0782 | duration=25.2916[0m
+[[36m11-18 11:49:20[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+[[36m11-18 11:49:46[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 33 | 20/103 | 0.82 it/sec | loss 2.1127[0m
+[[36m11-18 11:50:05[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 33 | 40/103 | 0.92 it/sec | loss 2.0745[0m
+[[36m11-18 11:50:25[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 33 | 60/103 | 0.95 it/sec | loss 2.0775[0m
+[[36m11-18 11:50:44[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 33 | 80/103 | 0.97 it/sec | loss 2.2058[0m
+[[36m11-18 11:51:02[0m][[34mflashy.solver[0m][[32mINFO[0m] - Train | Epoch 33 | 100/103 | 0.99 it/sec | loss 2.3461[0m
+[[36m11-18 11:51:03[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 33 | loss=2.3447 | duration=102.6953[0m
+[[36m11-18 11:51:13[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 33 | 5/25 | 0.61 it/sec | loss 5.5369[0m
+[[36m11-18 11:51:18[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 33 | 10/25 | 0.76 it/sec | loss 5.4949[0m
+[[36m11-18 11:51:23[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 33 | 15/25 | 0.81 it/sec | loss 5.4946[0m
+[[36m11-18 11:51:28[0m][[34mflashy.solver[0m][[32mINFO[0m] - Valid | Epoch 33 | 20/25 | 0.85 it/sec | loss 5.4931[0m
+[[36m11-18 11:51:29[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 33 | loss=5.3626 | duration=25.8489[0m
+[[36m11-18 11:51:29[0m][[34mbm.solver[0m][[33mWARNING[0m] - Model valid_loss did not improve for 10 epochs. Stopping the training.[0m
+[[36m11-18 11:51:29[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+Finished: Wed Nov 18 11:51:32 AM EST 2026

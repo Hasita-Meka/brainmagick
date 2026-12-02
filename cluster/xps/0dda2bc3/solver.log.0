@@ -1,0 +1,9 @@
+[[36m11-17 11:46:07[0m][[34mdora.distrib[0m][[32mINFO[0m] - world_size is 1, skipping init.[0m
+[[36m11-17 12:21:13[0m][[34mdora.distrib[0m][[32mINFO[0m] - world_size is 1, skipping init.[0m
+[[36m11-17 12:21:14[0m][[34mbm.dataset[0m][[33mWARNING[0m] - Requested 1000 recordings but only found 33[0m
+[[36m11-17 12:21:48[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 6/33 | 6.26 it/sec[0m
+[[36m11-17 12:21:49[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 12/33 | 7.52 it/sec[0m
+[[36m11-17 12:21:50[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 18/33 | 8.12 it/sec[0m
+[[36m11-17 12:21:50[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 24/33 | 8.10 it/sec[0m
+[[36m11-17 12:21:51[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 30/33 | 8.38 it/sec[0m
+[[36m11-17 12:21:51[0m][[34mbm.dataset[0m][[32mINFO[0m] - # Examples (train | valid | test): 26283 | 6154 | 6265[0m

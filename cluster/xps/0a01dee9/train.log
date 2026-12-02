@@ -1,0 +1,3 @@
+[2026-11-17 17:32:58,792][bm._env][WARNING] - Hostname d1004 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+[2026-11-17 17:32:58,862][bm.train][INFO] - For logs, checkpoints and samples, check /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/xps/0a01dee9.
+[2026-11-17 17:32:58,862][bm.train][INFO] - Caching intermediate data under /courses/CS7150.202710/students/meka.ha/cache.

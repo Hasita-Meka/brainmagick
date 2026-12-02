@@ -1,0 +1,650 @@
+Tesla P100-PCIE-12GB, 12288 MiB
+Started: Tue Dec  1 03:56:00 PM EST 2026  args: -m ext.repo_hooks.check_targets 4395629c w2v
+Hostname c2193 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:237: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:255: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+Hostname c2193 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+Requested 1000 recordings but only found 33
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S04/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S06/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S03/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S05/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S01/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 88427 =      0.000 ...   736.892 secs
+    Range : 0 ... 88187 =      0.000 ...   734.892 secs
+Ready.
+Ready.
+    Range : 0 ... 87965 =      0.000 ...   733.042 secs
+    Range : 0 ... 88151 =      0.000 ...   734.592 secs
+    Range : 0 ... 89477 =      0.000 ...   745.642 secs
+Ready.
+Ready.
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S07/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S08/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S09/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 88505 =      0.000 ...   737.542 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S10/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S11/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 88697 =      0.000 ...   739.142 secs
+Ready.
+    Range : 0 ... 88487 =      0.000 ...   737.392 secs
+Ready.
+    Range : 0 ... 87503 =      0.000 ...   729.192 secs
+Ready.
+    Range : 0 ... 88697 =      0.000 ...   739.142 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S12/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S13/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S14/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87629 =      0.000 ...   730.242 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S15/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S16/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 88385 =      0.000 ...   736.542 secs
+Ready.
+    Range : 0 ... 88037 =      0.000 ...   733.642 secs
+Ready.
+    Range : 0 ... 88511 =      0.000 ...   737.592 secs
+Ready.
+    Range : 0 ... 88061 =      0.000 ...   733.842 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S17/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S18/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S19/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87755 =      0.000 ...   731.292 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S20/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S21/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 88835 =      0.000 ...   740.292 secs
+Ready.
+    Range : 0 ... 89609 =      0.000 ...   746.742 secs
+Ready.
+    Range : 0 ... 88421 =      0.000 ...   736.842 secs
+Ready.
+    Range : 0 ... 89027 =      0.000 ...   741.892 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S22/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S23/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S25/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87605 =      0.000 ...   730.042 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S37/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S38/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87599 =      0.000 ...   729.992 secs
+Ready.
+    Range : 0 ... 87767 =      0.000 ...   731.392 secs
+Ready.
+    Range : 0 ... 87293 =      0.000 ...   727.442 secs
+Ready.
+    Range : 0 ... 87395 =      0.000 ...   728.292 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S39/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S40/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S41/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87527 =      0.000 ...   729.392 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S42/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S43/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87749 =      0.000 ...   731.242 secs
+Ready.
+    Range : 0 ... 87605 =      0.000 ...   730.042 secs
+Ready.
+    Range : 0 ... 87383 =      0.000 ...   728.192 secs
+Ready.
+    Range : 0 ... 87485 =      0.000 ...   729.042 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S44/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S45/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S48/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87479 =      0.000 ...   728.992 secs
+Ready.
+    Range : 0 ... 87623 =      0.000 ...   730.192 secs
+Ready.
+    Range : 0 ... 87413 =      0.000 ...   728.442 secs
+Ready.
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+801 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+188 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+790 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+188 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+791 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+186 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+798 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+791 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+189 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+802 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+188 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+795 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+803 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+799 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+795 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+796 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+793 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+791 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+186 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+794 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+797 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+790 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+189 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+789 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+804 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+186 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+807 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+803 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+799 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+188 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+795 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+794 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+188 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+795 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+189 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+186 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+796 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+189 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+186 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+797 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+801 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+799 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+189 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+796 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+796 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+795 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+186 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+800 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+188 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+791 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/flashy/loggers/tensorboard.py:47: UserWarning: tensorboard package was not found: use pip install tensorboard
+  warnings.warn("tensorboard package was not found: use pip install tensorboard")
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/flashy/solver.py:164: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state = torch.load(self.checkpoint_path, 'cpu')
+windows checked: 5972
+gap quantiles (50, 90, 99, max): [2.000e-04 5.105e-01 6.876e-01 7.497e-01]
+share of windows with gap > 1e-3: 0.27
+gap by the matched clip's pool tag:
+      count  median     max
+tag                        
+gap      66  0.5175  0.6109
+test   5906  0.0002  0.7497
+median gap, participant S01 vs the rest: 0.0002 0.0002
+best shift (samples) among windows with gap > 1e-3: {1: 695, -1: 542, 2: 169, -2: 144, 0: 60}
+their median gap after the best shift: 0.3362
+worst windows:
+uid  seg   start  clip  tag    gap  best_shift
+S06    3 19.9544   398 test 0.7355          -2
+S21    3 19.9567   398 test 0.7355          -2
+S23    3 19.9577   398 test 0.7355          -2
+S04    3 11.0537   374 test 0.7497           2
+S17    3 11.0537   374 test 0.7497           2
+S12    3 11.0527   374 test 0.7497           2
+S10    3 11.0537   374 test 0.7497           2
+S48    3 11.0531   374 test 0.7497           2
+matched windows per participant: min 180 max 181
+Finished: Tue Dec  1 03:56:43 PM EST 2026

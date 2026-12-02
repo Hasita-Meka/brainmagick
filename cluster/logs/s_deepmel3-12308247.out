@@ -1,0 +1,852 @@
+Tesla P100-PCIE-12GB, 12288 MiB
+Started: Tue Dec  1 07:49:12 PM EST 2026  args: -m ext.repo_hooks.export_scores 2fe8bdbf deepmel3 3
+Hostname c2193 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:237: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:255: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+Hostname c2193 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+Requested 1000 recordings but only found 33
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S03/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S01/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S05/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S04/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S06/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 88151 =      0.000 ...   734.592 secs
+    Range : 0 ... 89477 =      0.000 ...   745.642 secs
+    Range : 0 ... 88187 =      0.000 ...   734.892 secs
+    Range : 0 ... 88427 =      0.000 ...   736.892 secs
+    Range : 0 ... 87965 =      0.000 ...   733.042 secs
+Ready.
+Ready.
+Ready.
+Ready.
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S07/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S09/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S08/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S10/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 88505 =      0.000 ...   737.542 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S11/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 88487 =      0.000 ...   737.392 secs
+Ready.
+    Range : 0 ... 88697 =      0.000 ...   739.142 secs
+Ready.
+    Range : 0 ... 87503 =      0.000 ...   729.192 secs
+Ready.
+    Range : 0 ... 88697 =      0.000 ...   739.142 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S12/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S13/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S14/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87629 =      0.000 ...   730.242 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S15/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S16/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 88385 =      0.000 ...   736.542 secs
+Ready.
+    Range : 0 ... 88037 =      0.000 ...   733.642 secs
+Ready.
+    Range : 0 ... 88511 =      0.000 ...   737.592 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S17/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 88061 =      0.000 ...   733.842 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S18/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S19/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S20/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87755 =      0.000 ...   731.292 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S21/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 88835 =      0.000 ...   740.292 secs
+Ready.
+    Range : 0 ... 89609 =      0.000 ...   746.742 secs
+Ready.
+    Range : 0 ... 88421 =      0.000 ...   736.842 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S22/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 89027 =      0.000 ...   741.892 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S23/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S25/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S37/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87605 =      0.000 ...   730.042 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S38/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87599 =      0.000 ...   729.992 secs
+Ready.
+    Range : 0 ... 87767 =      0.000 ...   731.392 secs
+Ready.
+    Range : 0 ... 87293 =      0.000 ...   727.442 secs
+Ready.
+    Range : 0 ... 87395 =      0.000 ...   728.292 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S39/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S40/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S41/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S42/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87527 =      0.000 ...   729.392 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S43/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87749 =      0.000 ...   731.242 secs
+Ready.
+    Range : 0 ... 87605 =      0.000 ...   730.042 secs
+Ready.
+    Range : 0 ... 87383 =      0.000 ...   728.192 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S44/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87485 =      0.000 ...   729.042 secs
+Ready.
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S45/meg-sr120-hp0-raw.fif...
+Opening raw data file /courses/CS7150.202710/students/meka.ha/cache/studies/brennan2019/S48/meg-sr120-hp0-raw.fif...
+    Range : 0 ... 87479 =      0.000 ...   728.992 secs
+Ready.
+    Range : 0 ... 87623 =      0.000 ...   730.192 secs
+Ready.
+    Range : 0 ... 87413 =      0.000 ...   728.442 secs
+Ready.
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+801 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+188 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+790 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+188 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+791 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+186 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+798 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+791 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+189 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+802 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+188 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+795 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+803 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+799 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+795 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+796 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+793 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+791 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+186 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+794 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+797 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+790 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+189 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+789 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+804 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+186 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+807 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+803 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+799 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+188 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+795 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+794 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+188 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+795 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+189 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+186 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+796 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+189 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+186 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+797 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+801 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+799 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+189 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+796 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+187 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+796 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+185 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+795 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+186 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+800 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Adding metadata with 15 columns
+190 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+188 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Not setting metadata
+791 matching events found
+Setting baseline interval to [-0.5, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+test windows: 6265, matched to a pool clip: 5972 (180 to 181 per participant)
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/flashy/loggers/tensorboard.py:47: UserWarning: tensorboard package was not found: use pip install tensorboard
+  warnings.warn("tensorboard package was not found: use pip install tensorboard")
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/flashy/solver.py:164: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state = torch.load(self.checkpoint_path, 'cpu')
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+target gap, the participant the pool was built from: max 9.1e-02 (want < 1e-3)
+target gap, other participants: median 5.2e-02, share above 1e-3: 1.00
+(33, 181, 2040) test clips: 181 participants: 33
+Finished: Tue Dec  1 07:49:57 PM EST 2026

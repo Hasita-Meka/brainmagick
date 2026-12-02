@@ -1,0 +1,81 @@
+Started: Tue Nov 17 11:45:36 AM EST 2026
+Hostname c0584 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:237: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:255: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:228: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  return hydra.main(
+[2026-11-17 11:46:07,240][bm._env][WARNING] - Hostname c0584 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+[2026-11-17 11:46:07,279][bm.train][INFO] - For logs, checkpoints and samples, check /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/xps/0dda2bc3.
+[2026-11-17 11:46:07,279][bm.train][INFO] - Caching intermediate data under /courses/CS7150.202710/students/meka.ha/cache.
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/hydra/_internal/hydra.py:119: UserWarning: Future Hydra versions will no longer change working directory at job runtime by default.
+See https://hydra.cc/docs/1.2/upgrades/1.1_to_1.2/changes_to_job_working_dir/ for more information.
+  ret = run_job(
+[[36m11-17 11:46:07[0m][[34mdora.distrib[0m][[32mINFO[0m] - world_size is 1, skipping init.[0m
+Downloading `brennan2019` files to /courses/CS7150.202710/students/meka.ha/data/brennan2019/download...
+  0%|          | 0/56 [00:00<?, ?it/s]  0%|          | 0/56 [00:00<?, ?it/s]
+Error executing job with overrides: ['download_only=true', 'dset.selections=[brennan2019]']
+Traceback (most recent call last):
+  File "/courses/CS7150.202710/students/meka.ha/brainmagick/bm/train.py", line 186, in main
+    return run(args)
+  File "/courses/CS7150.202710/students/meka.ha/brainmagick/bm/train.py", line 141, in run
+    solver = get_solver(args)
+  File "/courses/CS7150.202710/students/meka.ha/brainmagick/bm/train.py", line 52, in get_solver
+    dsets = dset.get_datasets(
+  File "/courses/CS7150.202710/students/meka.ha/brainmagick/bm/dataset.py", line 450, in get_datasets
+    all_recordings = _extract_recordings(
+  File "/courses/CS7150.202710/students/meka.ha/brainmagick/bm/dataset.py", line 391, in _extract_recordings
+    recording_lists = [list(studies.from_selection(select)) for select in selections]
+  File "/courses/CS7150.202710/students/meka.ha/brainmagick/bm/dataset.py", line 391, in <listcomp>
+    recording_lists = [list(studies.from_selection(select)) for select in selections]
+  File "/courses/CS7150.202710/students/meka.ha/brainmagick/bm/studies/brennan2019.py", line 270, in iter
+    _prepare()
+  File "/courses/CS7150.202710/students/meka.ha/brainmagick/bm/studies/brennan2019.py", line 68, in _prepare
+    _download_file(url + file, paths.download)
+  File "/courses/CS7150.202710/students/meka.ha/brainmagick/bm/studies/brennan2019.py", line 36, in _download_file
+    urlretrieve(url)
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/urllib/request.py", line 247, in urlretrieve
+    with contextlib.closing(urlopen(url, data)) as fp:
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/urllib/request.py", line 222, in urlopen
+    return opener.open(url, data, timeout)
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/urllib/request.py", line 531, in open
+    response = meth(req, response)
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/urllib/request.py", line 640, in http_response
+    response = self.parent.error(
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/urllib/request.py", line 569, in error
+    return self._call_chain(*args)
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/urllib/request.py", line 502, in _call_chain
+    result = func(*args)
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/urllib/request.py", line 649, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 403: Forbidden
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.
+Finished: Tue Nov 17 11:46:08 AM EST 2026
+0	/courses/CS7150.202710/students/meka.ha/data/brennan2019
+0	/courses/CS7150.202710/students/meka.ha/cache

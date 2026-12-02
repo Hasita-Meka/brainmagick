@@ -1,0 +1,16 @@
+Tesla P100-PCIE-12GB, 12288 MiB
+Started: Tue Dec  1 02:24:28 PM EST 2026  args: -m ext.repo_hooks.export_scores 4395629c w2v 1
+Hostname c2193 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+Traceback (most recent call last):
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/courses/CS7150.202710/students/meka.ha/brainmagick/ext/repo_hooks/export_scores.py", line 142, in <module>
+    main(*sys.argv[1:])
+  File "/courses/CS7150.202710/students/meka.ha/brainmagick/ext/repo_hooks/export_scores.py", line 124, in main
+    Yp = torch.from_numpy(np.load(f"results/Y_{name}.npy")).cuda()
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/numpy/lib/npyio.py", line 405, in load
+    fid = stack.enter_context(open(os_fspath(file), "rb"))
+FileNotFoundError: [Errno 2] No such file or directory: 'results/Y_w2v.npy'
+Finished: Tue Dec  1 02:24:39 PM EST 2026

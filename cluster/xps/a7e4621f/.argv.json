@@ -1,0 +1,1 @@
+["model=clip_conv", "dset.selections=[\"broderick2019\"]", "seed=2036", "test.wer_recordings=100", "dset.features=[\"MelSpectrum\"]"]

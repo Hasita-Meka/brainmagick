@@ -1,0 +1,1 @@
+["model=clip_conv", "dset.selections=[\"brennan2019\"]", "seed=2037", "optim.batch_size=256"]

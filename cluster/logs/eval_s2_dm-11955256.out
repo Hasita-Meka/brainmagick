@@ -1,0 +1,382 @@
+Tesla P100-PCIE-12GB, 12288 MiB
+Started: Tue Nov 17 04:45:44 PM EST 2026  args: sigs=[ba38d581,765c995a]
+Hostname c2193 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:237: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:255: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+[[36m11-17 16:46:09[0m][[34mbm.play[0m][[32mINFO[0m] - Loading solver from XP ba38d581. Overrides used: ['model=clip_conv', 'dset.selections=["brennan2019"]', 'seed=2037', 'optim.batch_size=256'][0m
+[[36m11-17 16:46:09[0m][[34mbm._env[0m][[33mWARNING[0m] - Hostname c2193 not defined in /conf/study_paths/study_paths.yaml. Using default paths.[0m
+[[36m11-17 16:46:09[0m][[34mbm.dataset[0m][[33mWARNING[0m] - Requested 1000 recordings but only found 33[0m
+Running eval on 2 signatures: ['ba38d581', '765c995a']
+        saving to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures
+[[36m11-17 16:46:12[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 6/33 | 5.71 it/sec[0m
+[[36m11-17 16:46:12[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 12/33 | 7.04 it/sec[0m
+[[36m11-17 16:46:13[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 18/33 | 7.68 it/sec[0m
+[[36m11-17 16:46:14[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 24/33 | 8.06 it/sec[0m
+[[36m11-17 16:46:14[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 30/33 | 8.31 it/sec[0m
+[[36m11-17 16:46:14[0m][[34mbm.dataset[0m][[32mINFO[0m] - # Examples (train | valid | test): 26283 | 6154 | 6265[0m
+[[36m11-17 16:46:15[0m][[34mbm.train[0m][[32mINFO[0m] - Model hash: e6e7ccb2ed8fbd56ae0826ce9707f7837b8d62c7[0m
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/flashy/loggers/tensorboard.py:47: UserWarning: tensorboard package was not found: use pip install tensorboard
+  warnings.warn("tensorboard package was not found: use pip install tensorboard")
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/flashy/solver.py:164: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state = torch.load(self.checkpoint_path, 'cpu')
+[[36m11-17 16:46:16[0m][[34m__main__[0m][[32mINFO[0m] - test studies: ['brennan2019'][0m
+[[36m11-17 16:46:16[0m][[34m__main__[0m][[32mINFO[0m] - Running Evaluation on selected test dataset None in /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/ba38d581/metadata.csv[0m
+[[36m11-17 16:46:16[0m][[34m__main__[0m][[32mINFO[0m] - Extracting test data[0m
+[[36m11-17 16:46:23[0m][[34m__main__[0m][[32mINFO[0m] - extract | 3/63 | 0.54 it/sec[0m
+[[36m11-17 16:46:24[0m][[34m__main__[0m][[32mINFO[0m] - extract | 6/63 | 0.84 it/sec[0m
+[[36m11-17 16:46:25[0m][[34m__main__[0m][[32mINFO[0m] - extract | 9/63 | 1.08 it/sec[0m
+[[36m11-17 16:46:26[0m][[34m__main__[0m][[32mINFO[0m] - extract | 12/63 | 1.28 it/sec[0m
+[[36m11-17 16:46:27[0m][[34m__main__[0m][[32mINFO[0m] - extract | 15/63 | 1.46 it/sec[0m
+[[36m11-17 16:46:28[0m][[34m__main__[0m][[32mINFO[0m] - extract | 18/63 | 1.59 it/sec[0m
+[[36m11-17 16:46:29[0m][[34m__main__[0m][[32mINFO[0m] - extract | 21/63 | 1.63 it/sec[0m
+[[36m11-17 16:46:30[0m][[34m__main__[0m][[32mINFO[0m] - extract | 24/63 | 1.72 it/sec[0m
+[[36m11-17 16:46:32[0m][[34m__main__[0m][[32mINFO[0m] - extract | 27/63 | 1.74 it/sec[0m
+[[36m11-17 16:46:33[0m][[34m__main__[0m][[32mINFO[0m] - extract | 30/63 | 1.82 it/sec[0m
+[[36m11-17 16:46:34[0m][[34m__main__[0m][[32mINFO[0m] - extract | 33/63 | 1.84 it/sec[0m
+[[36m11-17 16:46:36[0m][[34m__main__[0m][[32mINFO[0m] - extract | 36/63 | 1.84 it/sec[0m
+[[36m11-17 16:46:37[0m][[34m__main__[0m][[32mINFO[0m] - extract | 39/63 | 1.88 it/sec[0m
+[[36m11-17 16:46:39[0m][[34m__main__[0m][[32mINFO[0m] - extract | 42/63 | 1.87 it/sec[0m
+[[36m11-17 16:46:40[0m][[34m__main__[0m][[32mINFO[0m] - extract | 45/63 | 1.92 it/sec[0m
+[[36m11-17 16:46:41[0m][[34m__main__[0m][[32mINFO[0m] - extract | 48/63 | 1.92 it/sec[0m
+[[36m11-17 16:46:43[0m][[34m__main__[0m][[32mINFO[0m] - extract | 51/63 | 1.92 it/sec[0m
+[[36m11-17 16:46:44[0m][[34m__main__[0m][[32mINFO[0m] - extract | 54/63 | 1.95 it/sec[0m
+[[36m11-17 16:46:46[0m][[34m__main__[0m][[32mINFO[0m] - extract | 57/63 | 1.95 it/sec[0m
+[[36m11-17 16:46:47[0m][[34m__main__[0m][[32mINFO[0m] - extract | 60/63 | 1.98 it/sec[0m
+[[36m11-17 16:46:48[0m][[34m__main__[0m][[32mINFO[0m] - Compute probabilities[0m
+[[36m11-17 16:46:48[0m][[34m__main__[0m][[32mINFO[0m] - Saving config output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/ba38d581[0m
+[[36m11-17 16:46:48[0m][[34m__main__[0m][[32mINFO[0m] - Compute probabilities for segments[0m
+[[36m11-17 16:46:49[0m][[34m__main__[0m][[32mINFO[0m] - probs | 1/7 | 2.15 it/sec[0m
+[[36m11-17 16:46:50[0m][[34m__main__[0m][[32mINFO[0m] - probs | 2/7 | 2.18 it/sec[0m
+[[36m11-17 16:46:50[0m][[34m__main__[0m][[32mINFO[0m] - probs | 3/7 | 2.20 it/sec[0m
+[[36m11-17 16:46:51[0m][[34m__main__[0m][[32mINFO[0m] - probs | 4/7 | 2.20 it/sec[0m
+[[36m11-17 16:46:51[0m][[34m__main__[0m][[32mINFO[0m] - probs | 5/7 | 2.19 it/sec[0m
+[[36m11-17 16:46:51[0m][[34m__main__[0m][[32mINFO[0m] - probs | 6/7 | 2.44 it/sec[0m
+[[36m11-17 16:46:51[0m][[34m__main__[0m][[32mINFO[0m] - Saving probs output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/ba38d581[0m
+[[36m11-17 16:46:51[0m][[34m__main__[0m][[32mINFO[0m] - Saving metadata output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/ba38d581[0m
+[[36m11-17 16:46:52[0m][[34m__main__[0m][[32mINFO[0m] - Compute accuracies[0m
+[[36m11-17 16:46:52[0m][[34m__main__[0m][[32mINFO[0m] - Top-1 acc: 4.90[0m
+[[36m11-17 16:46:52[0m][[34m__main__[0m][[32mINFO[0m] - Top-5 acc: 16.26[0m
+[[36m11-17 16:46:52[0m][[34m__main__[0m][[32mINFO[0m] - Top-10 acc: 25.84[0m
+[[36m11-17 16:46:52[0m][[34m__main__[0m][[32mINFO[0m] - Saving acc output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/ba38d581[0m
+[[36m11-17 16:46:52[0m][[34m__main__[0m][[32mINFO[0m] - n_test_samples: 6265[0m
+[[36m11-17 16:46:52[0m][[34m__main__[0m][[32mINFO[0m] - n_test_vocab: 126[0m
+[[36m11-17 16:46:52[0m][[34m__main__[0m][[32mINFO[0m] - n_test_segments: 190[0m
+[[36m11-17 16:46:52[0m][[34m__main__[0m][[32mINFO[0m] - n_neg_samples: 6265[0m
+[[36m11-17 16:46:52[0m][[34m__main__[0m][[32mINFO[0m] - n_neg_segments: 190[0m
+[[36m11-17 16:46:52[0m][[34m__main__[0m][[32mINFO[0m] - Saving stats output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/ba38d581[0m
+[[36m11-17 16:46:52[0m][[34m__main__[0m][[32mINFO[0m] - Loading solver 765c995a[0m
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:255: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+[[36m11-17 16:46:52[0m][[34mbm.play[0m][[32mINFO[0m] - Loading solver from XP 765c995a. Overrides used: ['model=clip_conv', 'dset.selections=["brennan2019"]', 'seed=2036', 'dset.features=["MelSpectrum"]', 'feature_model=deep_mel', 'optim.batch_size=256'][0m
+[[36m11-17 16:46:52[0m][[34mbm._env[0m][[33mWARNING[0m] - Hostname c2193 not defined in /conf/study_paths/study_paths.yaml. Using default paths.[0m
+[[36m11-17 16:46:52[0m][[34mbm.dataset[0m][[33mWARNING[0m] - Requested 1000 recordings but only found 33[0m
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+[[36m11-17 16:46:54[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 6/33 | 8.15 it/sec[0m
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+[[36m11-17 16:46:54[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 12/33 | 8.70 it/sec[0m
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+[[36m11-17 16:46:55[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 18/33 | 8.94 it/sec[0m
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+[[36m11-17 16:46:56[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 24/33 | 9.06 it/sec[0m
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+[[36m11-17 16:46:56[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 30/33 | 9.14 it/sec[0m
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torchaudio/functional/functional.py:584: UserWarning: At least one mel filterbank has all zero values. The value for `n_mels` (120) may be set too high. Or, the value for `n_freqs` (257) may be set too low.
+  warnings.warn(
+[[36m11-17 16:46:56[0m][[34mbm.dataset[0m][[32mINFO[0m] - # Examples (train | valid | test): 26283 | 6154 | 6265[0m
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+[[36m11-17 16:46:57[0m][[34mbm.train[0m][[32mINFO[0m] - Feature model hash: 558404fdeeef01800d0057be0044d5269a16577a[0m
+[[36m11-17 16:46:57[0m][[34mbm.train[0m][[32mINFO[0m] - Model hash: 20acef1622d49a24e8a76ae8aeed204f2dc162d9[0m
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/flashy/loggers/tensorboard.py:47: UserWarning: tensorboard package was not found: use pip install tensorboard
+  warnings.warn("tensorboard package was not found: use pip install tensorboard")
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/flashy/solver.py:164: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state = torch.load(self.checkpoint_path, 'cpu')
+[[36m11-17 16:46:58[0m][[34m__main__[0m][[32mINFO[0m] - test studies: ['brennan2019'][0m
+[[36m11-17 16:46:58[0m][[34m__main__[0m][[32mINFO[0m] - Running Evaluation on selected test dataset None in /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/765c995a/metadata.csv[0m
+[[36m11-17 16:46:58[0m][[34m__main__[0m][[32mINFO[0m] - Extracting test data[0m
+[[36m11-17 16:47:04[0m][[34m__main__[0m][[32mINFO[0m] - extract | 3/63 | 0.72 it/sec[0m
+[[36m11-17 16:47:05[0m][[34m__main__[0m][[32mINFO[0m] - extract | 6/63 | 1.06 it/sec[0m
+[[36m11-17 16:47:06[0m][[34m__main__[0m][[32mINFO[0m] - extract | 9/63 | 1.31 it/sec[0m
+[[36m11-17 16:47:07[0m][[34m__main__[0m][[32mINFO[0m] - extract | 12/63 | 1.51 it/sec[0m
+[[36m11-17 16:47:08[0m][[34m__main__[0m][[32mINFO[0m] - extract | 15/63 | 1.66 it/sec[0m
+[[36m11-17 16:47:09[0m][[34m__main__[0m][[32mINFO[0m] - extract | 18/63 | 1.79 it/sec[0m
+[[36m11-17 16:47:10[0m][[34m__main__[0m][[32mINFO[0m] - extract | 21/63 | 1.89 it/sec[0m
+[[36m11-17 16:47:11[0m][[34m__main__[0m][[32mINFO[0m] - extract | 24/63 | 1.94 it/sec[0m
+[[36m11-17 16:47:12[0m][[34m__main__[0m][[32mINFO[0m] - extract | 27/63 | 2.02 it/sec[0m
+[[36m11-17 16:47:13[0m][[34m__main__[0m][[32mINFO[0m] - extract | 30/63 | 2.08 it/sec[0m
+[[36m11-17 16:47:14[0m][[34m__main__[0m][[32mINFO[0m] - extract | 33/63 | 2.14 it/sec[0m
+[[36m11-17 16:47:15[0m][[34m__main__[0m][[32mINFO[0m] - extract | 36/63 | 2.18 it/sec[0m
+[[36m11-17 16:47:17[0m][[34m__main__[0m][[32mINFO[0m] - extract | 39/63 | 2.22 it/sec[0m
+[[36m11-17 16:47:18[0m][[34m__main__[0m][[32mINFO[0m] - extract | 42/63 | 2.26 it/sec[0m
+[[36m11-17 16:47:19[0m][[34m__main__[0m][[32mINFO[0m] - extract | 45/63 | 2.30 it/sec[0m
+[[36m11-17 16:47:20[0m][[34m__main__[0m][[32mINFO[0m] - extract | 48/63 | 2.33 it/sec[0m
+[[36m11-17 16:47:21[0m][[34m__main__[0m][[32mINFO[0m] - extract | 51/63 | 2.36 it/sec[0m
+[[36m11-17 16:47:22[0m][[34m__main__[0m][[32mINFO[0m] - extract | 54/63 | 2.38 it/sec[0m
+[[36m11-17 16:47:23[0m][[34m__main__[0m][[32mINFO[0m] - extract | 57/63 | 2.41 it/sec[0m
+[[36m11-17 16:47:24[0m][[34m__main__[0m][[32mINFO[0m] - extract | 60/63 | 2.44 it/sec[0m
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+[[36m11-17 16:47:25[0m][[34m__main__[0m][[32mINFO[0m] - Compute probabilities[0m
+[[36m11-17 16:47:25[0m][[34m__main__[0m][[32mINFO[0m] - Saving config output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/765c995a[0m
+[[36m11-17 16:47:25[0m][[34m__main__[0m][[32mINFO[0m] - Compute probabilities for segments[0m
+[[36m11-17 16:47:25[0m][[34m__main__[0m][[32mINFO[0m] - probs | 1/7 | 2.48 it/sec[0m
+[[36m11-17 16:47:26[0m][[34m__main__[0m][[32mINFO[0m] - probs | 2/7 | 2.48 it/sec[0m
+[[36m11-17 16:47:26[0m][[34m__main__[0m][[32mINFO[0m] - probs | 3/7 | 2.48 it/sec[0m
+[[36m11-17 16:47:27[0m][[34m__main__[0m][[32mINFO[0m] - probs | 4/7 | 2.48 it/sec[0m
+[[36m11-17 16:47:27[0m][[34m__main__[0m][[32mINFO[0m] - probs | 5/7 | 2.48 it/sec[0m
+[[36m11-17 16:47:27[0m][[34m__main__[0m][[32mINFO[0m] - probs | 6/7 | 2.76 it/sec[0m
+[[36m11-17 16:47:27[0m][[34m__main__[0m][[32mINFO[0m] - Saving probs output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/765c995a[0m
+[[36m11-17 16:47:27[0m][[34m__main__[0m][[32mINFO[0m] - Saving metadata output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/765c995a[0m
+[[36m11-17 16:47:28[0m][[34m__main__[0m][[32mINFO[0m] - Compute accuracies[0m
+[[36m11-17 16:47:28[0m][[34m__main__[0m][[32mINFO[0m] - Top-1 acc: 5.20[0m
+[[36m11-17 16:47:28[0m][[34m__main__[0m][[32mINFO[0m] - Top-5 acc: 16.42[0m
+[[36m11-17 16:47:28[0m][[34m__main__[0m][[32mINFO[0m] - Top-10 acc: 24.02[0m
+[[36m11-17 16:47:28[0m][[34m__main__[0m][[32mINFO[0m] - Saving acc output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/765c995a[0m
+[[36m11-17 16:47:28[0m][[34m__main__[0m][[32mINFO[0m] - n_test_samples: 6265[0m
+[[36m11-17 16:47:28[0m][[34m__main__[0m][[32mINFO[0m] - n_test_vocab: 126[0m
+[[36m11-17 16:47:28[0m][[34m__main__[0m][[32mINFO[0m] - n_test_segments: 190[0m
+[[36m11-17 16:47:28[0m][[34m__main__[0m][[32mINFO[0m] - n_neg_samples: 6265[0m
+[[36m11-17 16:47:28[0m][[34m__main__[0m][[32mINFO[0m] - n_neg_segments: 190[0m
+[[36m11-17 16:47:28[0m][[34m__main__[0m][[32mINFO[0m] - Saving stats output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/765c995a[0m
+Finished: Tue Nov 17 04:47:28 PM EST 2026

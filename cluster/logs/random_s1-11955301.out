@@ -1,0 +1,114 @@
+Tesla V100-SXM2-32GB, 32768 MiB
+Started: Tue Nov 17 08:55:32 PM EST 2026  args: 3b8b933e optim.batch_size=256
+Hostname d1004 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:237: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+[1mParser[0m Injecting argv ['model=clip_conv', 'dset.selections=["brennan2019"]', 'seed=2036', 'optim.max_batches=1', 'optim.epochs=1', 'test.wer_random=true'] from sig 3b8b933e
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:255: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:228: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  return hydra.main(
+[2026-11-17 20:56:14,696][bm._env][WARNING] - Hostname d1004 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+[2026-11-17 20:56:14,765][bm.train][INFO] - For logs, checkpoints and samples, check /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/xps/3b8b933e.
+[2026-11-17 20:56:14,765][bm.train][INFO] - Caching intermediate data under /courses/CS7150.202710/students/meka.ha/cache.
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/hydra/_internal/hydra.py:119: UserWarning: Future Hydra versions will no longer change working directory at job runtime by default.
+See https://hydra.cc/docs/1.2/upgrades/1.1_to_1.2/changes_to_job_working_dir/ for more information.
+  ret = run_job(
+[[36m11-17 20:56:15[0m][[34mdora.distrib[0m][[32mINFO[0m] - world_size is 1, skipping init.[0m
+[[36m11-17 20:56:15[0m][[34mbm.dataset[0m][[33mWARNING[0m] - Requested 1000 recordings but only found 33[0m
+[[36m11-17 20:56:18[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 6/33 | 6.04 it/sec[0m
+[[36m11-17 20:56:19[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 12/33 | 7.36 it/sec[0m
+[[36m11-17 20:56:19[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 18/33 | 8.01 it/sec[0m
+[[36m11-17 20:56:20[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 24/33 | 7.80 it/sec[0m
+[[36m11-17 20:56:21[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 30/33 | 8.10 it/sec[0m
+[[36m11-17 20:56:21[0m][[34mbm.dataset[0m][[32mINFO[0m] - # Examples (train | valid | test): 26283 | 6154 | 6265[0m
+[[36m11-17 20:56:23[0m][[34mbm.train[0m][[32mINFO[0m] - Model hash: b938bfafa07f08bc13f1d5792e81297f7bc271ea[0m
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/flashy/loggers/tensorboard.py:47: UserWarning: tensorboard package was not found: use pip install tensorboard
+  warnings.warn("tensorboard package was not found: use pip install tensorboard")
+/courses/CS7150.202710/students/meka.ha/brainmagick/bm/cache.py:76: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(path)
+[[36m11-17 20:56:30[0m][[34mbm.solver[0m][[32mINFO[0m] - Scaler cache file /courses/CS7150.202710/students/meka.ha/cache/scaler/2066620ff3b3ad85/bf21a9e8fbc5a384.pkl[0m
+[[36m11-17 20:56:45[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 1 | loss=5.5789 | duration=15.5221[0m
+[[36m11-17 20:56:53[0m][[34mbm.solver[0m][[32mINFO[0m] - [1mNew best valid loss 5.5471[0m
+[[36m11-17 20:56:53[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 1 | loss=5.5471 | duration=8.0726[0m
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x14b10a1901f0>
+Traceback (most recent call last):
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1477, in __del__
+    self._shutdown_workers()
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1460, in _shutdown_workers
+    if w.is_alive():
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x14b10a1901f0>
+Traceback (most recent call last):
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1477, in __del__
+    self._shutdown_workers()
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1460, in _shutdown_workers
+    if w.is_alive():
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x14b10a1901f0>
+Traceback (most recent call last):
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1477, in __del__
+    self._shutdown_workers()
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1460, in _shutdown_workers
+    if w.is_alive():
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x14b10a1901f0>
+Traceback (most recent call last):
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1477, in __del__
+    self._shutdown_workers()
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1460, in _shutdown_workers
+    if w.is_alive():
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x14b10a1901f0>
+Traceback (most recent call last):
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1477, in __del__
+    self._shutdown_workers()
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1460, in _shutdown_workers
+    if w.is_alive():
+  File "/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+[[36m11-17 20:57:16[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 5/25 | 0.37 it/sec[0m
+[[36m11-17 20:57:24[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 10/25 | 0.46 it/sec[0m
+[[36m11-17 20:57:31[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 15/25 | 0.51 it/sec[0m
+[[36m11-17 20:57:38[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 20/25 | 0.54 it/sec[0m
+[[36m11-17 20:58:16[0m][[34mbm.wer[0m][[32mINFO[0m] - wer 6265 negatives selected[0m
+[[36m11-17 20:58:47[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 1253/6265 | 42.63 it/sec[0m
+[[36m11-17 20:59:17[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 2506/6265 | 42.43 it/sec[0m
+[[36m11-17 20:59:47[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 3759/6265 | 42.34 it/sec[0m
+[[36m11-17 21:00:16[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 5012/6265 | 42.30 it/sec[0m
+[[36m11-17 21:00:48[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTest Summary | Epoch 1 | wer=98.148% | wer_vocab=75.946% | duration=234.7834[0m
+[[36m11-17 21:00:48[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
+Finished: Tue Nov 17 09:00:52 PM EST 2026

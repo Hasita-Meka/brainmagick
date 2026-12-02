@@ -1,0 +1,89 @@
+Tesla P100-PCIE-12GB, 12288 MiB
+Started: Tue Nov 17 04:34:41 PM EST 2026  args: sigs=[4395629c]
+Hostname c2193 not defined in /conf/study_paths/study_paths.yaml. Using default paths.
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:237: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:279: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/dora/hydra.py:255: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  with initialize_config_dir(str(self.full_config_path), job_name=self._job_name,
+[[36m11-17 16:36:12[0m][[34mbm.play[0m][[32mINFO[0m] - Loading solver from XP 4395629c. Overrides used: ['model=clip_conv', 'dset.selections=["brennan2019"]', 'seed=2036', 'optim.batch_size=256'][0m
+[[36m11-17 16:36:12[0m][[34mbm._env[0m][[33mWARNING[0m] - Hostname c2193 not defined in /conf/study_paths/study_paths.yaml. Using default paths.[0m
+[[36m11-17 16:36:13[0m][[34mbm.dataset[0m][[33mWARNING[0m] - Requested 1000 recordings but only found 33[0m
+Running eval on 1 signatures: ['4395629c']
+        saving to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures
+[[36m11-17 16:36:20[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 6/33 | 4.16 it/sec[0m
+[[36m11-17 16:36:20[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 12/33 | 5.59 it/sec[0m
+[[36m11-17 16:36:21[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 18/33 | 6.40 it/sec[0m
+[[36m11-17 16:36:22[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 24/33 | 6.89 it/sec[0m
+[[36m11-17 16:36:22[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 30/33 | 7.27 it/sec[0m
+[[36m11-17 16:36:23[0m][[34mbm.dataset[0m][[32mINFO[0m] - # Examples (train | valid | test): 26283 | 6154 | 6265[0m
+[[36m11-17 16:36:24[0m][[34mbm.train[0m][[32mINFO[0m] - Model hash: b938bfafa07f08bc13f1d5792e81297f7bc271ea[0m
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/flashy/loggers/tensorboard.py:47: UserWarning: tensorboard package was not found: use pip install tensorboard
+  warnings.warn("tensorboard package was not found: use pip install tensorboard")
+/courses/CS7150.202710/students/meka.ha/envs/bm/lib/python3.8/site-packages/flashy/solver.py:164: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state = torch.load(self.checkpoint_path, 'cpu')
+[[36m11-17 16:36:25[0m][[34m__main__[0m][[32mINFO[0m] - test studies: ['brennan2019'][0m
+[[36m11-17 16:36:25[0m][[34m__main__[0m][[32mINFO[0m] - Running Evaluation on selected test dataset None in /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/4395629c/metadata.csv[0m
+[[36m11-17 16:36:25[0m][[34m__main__[0m][[32mINFO[0m] - Extracting test data[0m
+[[36m11-17 16:36:44[0m][[34m__main__[0m][[32mINFO[0m] - extract | 3/63 | 0.22 it/sec[0m
+[[36m11-17 16:36:44[0m][[34m__main__[0m][[32mINFO[0m] - extract | 6/63 | 0.37 it/sec[0m
+[[36m11-17 16:36:45[0m][[34m__main__[0m][[32mINFO[0m] - extract | 9/63 | 0.50 it/sec[0m
+[[36m11-17 16:36:46[0m][[34m__main__[0m][[32mINFO[0m] - extract | 12/63 | 0.62 it/sec[0m
+[[36m11-17 16:36:47[0m][[34m__main__[0m][[32mINFO[0m] - extract | 15/63 | 0.74 it/sec[0m
+[[36m11-17 16:36:49[0m][[34m__main__[0m][[32mINFO[0m] - extract | 18/63 | 0.82 it/sec[0m
+[[36m11-17 16:36:50[0m][[34m__main__[0m][[32mINFO[0m] - extract | 21/63 | 0.88 it/sec[0m
+[[36m11-17 16:36:51[0m][[34m__main__[0m][[32mINFO[0m] - extract | 24/63 | 0.96 it/sec[0m
+[[36m11-17 16:36:53[0m][[34m__main__[0m][[32mINFO[0m] - extract | 27/63 | 1.00 it/sec[0m
+[[36m11-17 16:36:54[0m][[34m__main__[0m][[32mINFO[0m] - extract | 30/63 | 1.07 it/sec[0m
+[[36m11-17 16:36:56[0m][[34m__main__[0m][[32mINFO[0m] - extract | 33/63 | 1.11 it/sec[0m
+[[36m11-17 16:36:57[0m][[34m__main__[0m][[32mINFO[0m] - extract | 36/63 | 1.16 it/sec[0m
+[[36m11-17 16:36:59[0m][[34m__main__[0m][[32mINFO[0m] - extract | 39/63 | 1.20 it/sec[0m
+[[36m11-17 16:37:00[0m][[34m__main__[0m][[32mINFO[0m] - extract | 42/63 | 1.23 it/sec[0m
+[[36m11-17 16:37:01[0m][[34m__main__[0m][[32mINFO[0m] - extract | 45/63 | 1.28 it/sec[0m
+[[36m11-17 16:37:03[0m][[34m__main__[0m][[32mINFO[0m] - extract | 48/63 | 1.29 it/sec[0m
+[[36m11-17 16:37:05[0m][[34m__main__[0m][[32mINFO[0m] - extract | 51/63 | 1.32 it/sec[0m
+[[36m11-17 16:37:06[0m][[34m__main__[0m][[32mINFO[0m] - extract | 54/63 | 1.35 it/sec[0m
+[[36m11-17 16:37:08[0m][[34m__main__[0m][[32mINFO[0m] - extract | 57/63 | 1.37 it/sec[0m
+[[36m11-17 16:37:09[0m][[34m__main__[0m][[32mINFO[0m] - extract | 60/63 | 1.41 it/sec[0m
+[[36m11-17 16:37:10[0m][[34m__main__[0m][[32mINFO[0m] - Compute probabilities[0m
+[[36m11-17 16:37:10[0m][[34m__main__[0m][[32mINFO[0m] - Saving config output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/4395629c[0m
+[[36m11-17 16:37:10[0m][[34m__main__[0m][[32mINFO[0m] - Compute probabilities for segments[0m
+[[36m11-17 16:37:11[0m][[34m__main__[0m][[32mINFO[0m] - probs | 1/7 | 1.56 it/sec[0m
+[[36m11-17 16:37:12[0m][[34m__main__[0m][[32mINFO[0m] - probs | 2/7 | 1.75 it/sec[0m
+[[36m11-17 16:37:12[0m][[34m__main__[0m][[32mINFO[0m] - probs | 3/7 | 1.86 it/sec[0m
+[[36m11-17 16:37:13[0m][[34m__main__[0m][[32mINFO[0m] - probs | 4/7 | 1.93 it/sec[0m
+[[36m11-17 16:37:13[0m][[34m__main__[0m][[32mINFO[0m] - probs | 5/7 | 1.98 it/sec[0m
+[[36m11-17 16:37:13[0m][[34m__main__[0m][[32mINFO[0m] - probs | 6/7 | 2.22 it/sec[0m
+[[36m11-17 16:37:13[0m][[34m__main__[0m][[32mINFO[0m] - Saving probs output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/4395629c[0m
+[[36m11-17 16:37:13[0m][[34m__main__[0m][[32mINFO[0m] - Saving metadata output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/4395629c[0m
+[[36m11-17 16:37:14[0m][[34m__main__[0m][[32mINFO[0m] - Compute accuracies[0m
+[[36m11-17 16:37:14[0m][[34m__main__[0m][[32mINFO[0m] - Top-1 acc: 5.38[0m
+[[36m11-17 16:37:14[0m][[34m__main__[0m][[32mINFO[0m] - Top-5 acc: 17.81[0m
+[[36m11-17 16:37:14[0m][[34m__main__[0m][[32mINFO[0m] - Top-10 acc: 27.81[0m
+[[36m11-17 16:37:14[0m][[34m__main__[0m][[32mINFO[0m] - Saving acc output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/4395629c[0m
+[[36m11-17 16:37:14[0m][[34m__main__[0m][[32mINFO[0m] - n_test_samples: 6265[0m
+[[36m11-17 16:37:14[0m][[34m__main__[0m][[32mINFO[0m] - n_test_vocab: 126[0m
+[[36m11-17 16:37:14[0m][[34m__main__[0m][[32mINFO[0m] - n_test_segments: 190[0m
+[[36m11-17 16:37:14[0m][[34m__main__[0m][[32mINFO[0m] - n_neg_samples: 6265[0m
+[[36m11-17 16:37:14[0m][[34m__main__[0m][[32mINFO[0m] - n_neg_segments: 190[0m
+[[36m11-17 16:37:14[0m][[34m__main__[0m][[32mINFO[0m] - Saving stats output to /courses/CS7150.202710/students/meka.ha/brainmagick/outputs/eval/signatures/4395629c[0m
+Finished: Tue Nov 17 04:37:18 PM EST 2026

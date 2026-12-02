@@ -1,0 +1,24 @@
+[[36m11-17 21:01:47[0m][[34mdora.distrib[0m][[32mINFO[0m] - world_size is 1, skipping init.[0m
+[[36m11-17 21:01:48[0m][[34mbm.dataset[0m][[33mWARNING[0m] - Requested 1000 recordings but only found 33[0m
+[[36m11-17 21:01:51[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 6/33 | 5.95 it/sec[0m
+[[36m11-17 21:01:51[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 12/33 | 7.32 it/sec[0m
+[[36m11-17 21:01:52[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 18/33 | 7.63 it/sec[0m
+[[36m11-17 21:01:53[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 24/33 | 7.41 it/sec[0m
+[[36m11-17 21:01:53[0m][[34mbm.dataset[0m][[32mINFO[0m] - Loading Subjects | 30/33 | 7.78 it/sec[0m
+[[36m11-17 21:01:54[0m][[34mbm.dataset[0m][[32mINFO[0m] - # Examples (train | valid | test): 26283 | 6154 | 6265[0m
+[[36m11-17 21:01:55[0m][[34mbm.train[0m][[32mINFO[0m] - Model hash: e6e7ccb2ed8fbd56ae0826ce9707f7837b8d62c7[0m
+[[36m11-17 21:02:02[0m][[34mbm.solver[0m][[32mINFO[0m] - Scaler cache file /courses/CS7150.202710/students/meka.ha/cache/scaler/2066620ff3b3ad85/bf21a9e8fbc5a384.pkl[0m
+[[36m11-17 21:02:17[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTrain Summary | Epoch 1 | loss=5.5840 | duration=14.4755[0m
+[[36m11-17 21:02:25[0m][[34mbm.solver[0m][[32mINFO[0m] - [1mNew best valid loss 5.5467[0m
+[[36m11-17 21:02:25[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mValid Summary | Epoch 1 | loss=5.5467 | duration=7.6832[0m
+[[36m11-17 21:02:46[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 5/25 | 0.41 it/sec[0m
+[[36m11-17 21:02:54[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 10/25 | 0.49 it/sec[0m
+[[36m11-17 21:03:01[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 15/25 | 0.54 it/sec[0m
+[[36m11-17 21:03:08[0m][[34mbm.wer[0m][[32mINFO[0m] - WER | 20/25 | 0.57 it/sec[0m
+[[36m11-17 21:03:44[0m][[34mbm.wer[0m][[32mINFO[0m] - wer 6265 negatives selected[0m
+[[36m11-17 21:04:15[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 1253/6265 | 41.62 it/sec[0m
+[[36m11-17 21:04:47[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 2506/6265 | 40.77 it/sec[0m
+[[36m11-17 21:05:17[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 3759/6265 | 40.74 it/sec[0m
+[[36m11-17 21:05:47[0m][[34mbm.wer[0m][[32mINFO[0m] - WER Rank | 5012/6265 | 41.01 it/sec[0m
+[[36m11-17 21:06:20[0m][[34mflashy.solver[0m][[32mINFO[0m] - [1mTest Summary | Epoch 1 | wer=98.340% | wer_vocab=77.095% | duration=234.8116[0m
+[[36m11-17 21:06:20[0m][[34mbm.solver[0m][[32mINFO[0m] - Scale Reject | Ratio 0.000%[0m
