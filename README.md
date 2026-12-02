@@ -18,19 +18,12 @@ This repository is a fork of [facebookresearch/brainmagick](https://github.com/f
 
 
 | Folder | Contents |
-
 | --- | --- |
-
 | `ext/` | Extension code: step zero, lineups, anchors, metrics, read-out, repo hooks |
-
 | `bm/` | The upstream package, plus our envelope target in `bm/features/audio.py` |
-
 | `notes/` | Code notes, committed predictions, word and window tables |
-
 | `results/` | Read-out files (reports, figures, logs); large score and feature arrays are not included |
-
 | `cluster/` | Slurm job scripts, job logs and per-run histories from Northeastern's Explorer cluster |
-
 | `tests/`, `demo/` | Synthetic checks for the extension code; the interactive demo (in progress) |
 
 
