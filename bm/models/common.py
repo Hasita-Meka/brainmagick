@@ -344,6 +344,11 @@ class ChannelMerger(nn.Module):
             radius_to_ban = self.dropout
             banned = (positions - center_to_ban).norm(dim=-1) <= radius_to_ban
             score_offset[banned] = float('-inf')
+        center = getattr(self, 'eval_ban_center', None)
+        if center is not None:  # evaluation-time region removal (project probes, guide 7.1)
+            c = torch.tensor(center, device=positions.device, dtype=positions.dtype)
+            score_offset[(positions - c).norm(dim=-1) <= self.eval_ban_radius] = float('-inf')
+        self.last_positions = positions.detach()
 
         if self.per_subject:
             _, cout, pos_dim = self.heads.shape
@@ -355,6 +360,7 @@ class ChannelMerger(nn.Module):
         scores = torch.einsum("bcd,bod->boc", embedding, heads)
         scores += score_offset[:, None]
         weights = torch.softmax(scores, dim=2)
+        self.last_weights = weights.detach()
         out = torch.einsum("bct,boc->bot", meg, weights)
         if self.training and self.usage_penalty > 0.:
             usage = weights.mean(dim=(0, 1)).sum()
