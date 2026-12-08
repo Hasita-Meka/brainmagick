@@ -17,7 +17,7 @@ from matplotlib.patches import Patch
 
 from .make_figures import FONT, R, data, fractions, loadS
 
-plt.rcParams.update({"font.family": FONT, "font.size": 7.2, "axes.spines.top": False, "axes.spines.right": False,
+plt.rcParams.update({"font.family": FONT, "font.size": 9, "axes.spines.top": False, "axes.spines.right": False,
                      "pdf.fonttype": 42})
 
 
@@ -34,10 +34,10 @@ def main():
     z = (env - env.mean()) / env.std()
     zn = z / (np.linalg.norm(z, axis=1, keepdims=True) + 1e-12)
     sec = np.arange(z.shape[1]) / 120.0
-    words = lambda c, n=30: textwrap.shorten(str(d["pool"].clip_words.iloc[c]), n, placeholder="…")
+    words = lambda c, n=27: textwrap.shorten(str(d["pool"].clip_words.iloc[c]), n, placeholder="…")
 
-    fig = plt.figure(figsize=(5.5, 3.5))
-    gs = fig.add_gridspec(2, 2, height_ratios=[1, 1.15], hspace=0.62, wspace=0.62)
+    fig = plt.figure(figsize=(7.4, 4.6))
+    gs = fig.add_gridspec(2, 2, height_ratios=[1, 1.15], hspace=0.62, wspace=0.95)
     for col, (group, colr, title) in enumerate(((d["hard"][t][:3], "#0F6E56", "(a) Most loudness-similar distractors"),
                                                 (d["easy"][t][:3], "#888780", "Random eligible distractors"))):
         ax = fig.add_subplot(gs[0, col])
@@ -45,11 +45,11 @@ def main():
         sims = [float(zn[i] @ zn[c]) for c in group]
         for k, c in enumerate(group):
             ax.plot(sec, z[c], color=colr, lw=0.9, alpha=0.95 - 0.2 * k)
-        ax.set_title(title + " (cos {})".format(", ".join("{:.2f}".format(v) for v in sims)), fontsize=7, loc="left")
-        ax.set_xlabel("Time (s); the word starts at 0.5 s", fontsize=6.8)
+        ax.set_title(title + " (cos {})".format(", ".join("{:.2f}".format(v) for v in sims)), fontsize=8.8, loc="left")
+        ax.set_xlabel("Time (s); the word starts at 0.5 s", fontsize=8.6)
         if col == 0:
-            ax.set_ylabel("Slow loudness envelope", fontsize=6.8)
-        ax.tick_params(labelsize=6.5)
+            ax.set_ylabel("Slow loudness envelope", fontsize=8.6)
+        ax.tick_params(labelsize=8.2)
     for col, (kind, others) in enumerate((("(b) Random lineup", d["easy"][t]), ("Loudness-matched lineup", d["hard"][t]))):
         ax = fig.add_subplot(gs[1, col])
         cand = np.r_[i, others][:50]
@@ -60,13 +60,13 @@ def main():
         top = order[:6] if rank <= 6 else order[:5] + [0]
         ax.barh(range(len(top)), prob[top], color=["#0F6E56" if k == 0 else "#B4B2A9" for k in top])
         ax.set_yticks(range(len(top)))
-        ax.set_yticklabels([("#{} ".format(rank) if (k == 0 and rank > 6) else "") + words(cand[k]) for k in top], fontsize=6.2)
+        ax.set_yticklabels([("#{} ".format(rank) if (k == 0 and rank > 6) else "") + words(cand[k]) for k in top], fontsize=8)
         ax.invert_yaxis()
-        ax.set_title("{}: heard clip ranked {} of 50".format(kind, rank), fontsize=7, loc="left")
-        ax.set_xlabel("Model probability", fontsize=6.8)
-        ax.tick_params(axis="x", labelsize=6.5)
+        ax.set_title("{}: heard clip ranked {} of 50".format(kind, rank), fontsize=8.8, loc="left")
+        ax.set_xlabel("Model probability", fontsize=8.6)
+        ax.tick_params(axis="x", labelsize=8.2)
     fig.legend(handles=[Patch(color="#0F6E56", label="clip actually heard"), Patch(color="#B4B2A9", label="distractor")],
-               frameon=False, loc="upper center", ncol=2, fontsize=6.8, bbox_to_anchor=(0.5, 0.0))
+               frameon=False, loc="upper center", ncol=2, fontsize=8.6, bbox_to_anchor=(0.5, 0.0))
     for ext in ("pdf", "png"):
         fig.savefig(R + "figures/report_example." + ext, dpi=250, bbox_inches="tight")
     print("report_example written: test clip {}, participant {}, heard clip \"{}\"".format(t, int(p), words(i, 60)))
